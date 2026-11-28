@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:06:46.335Z",
+  "updatedAt": "2026-11-28T17:07:41.350Z",
   "updatedThai": "29 พ.ย. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -634,14 +634,14 @@
       "date": "2026-11-28",
       "dayName": "28 พ.ย. (วันเสาร์)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1574 & เบิร์น +475 kcal)",
-      "caloriesEaten": 1574,
+      "statusText": "✓ Super Deficit (กิน 1852 & เบิร์น +475 kcal)",
+      "caloriesEaten": 1852,
       "exerciseBurn": 475,
       "baseTdee": 2200,
       "tdee": 2675,
-      "deficitBurn": 1101,
-      "rawDeficit": -1101,
-      "protein": 171,
+      "deficitBurn": 823,
+      "rawDeficit": -823,
+      "protein": 173,
       "workouts": [
         {
           "id": "w_1795871141609",
@@ -659,6 +659,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1795885660129,
+          "time": "00:07",
+          "name": "Full moon",
+          "cal": 278,
+          "p": 2,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1795880610781,
           "time": "22:43",
