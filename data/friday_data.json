@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T16:15:59.070Z",
+  "updatedAt": "2026-11-29T16:16:13.613Z",
   "updatedThai": "29 พ.ย. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -643,13 +643,13 @@
       "date": "2026-11-29",
       "dayName": "29 พ.ย. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1040 & เบิร์น +457 kcal)",
-      "caloriesEaten": 1040,
+      "statusText": "✓ Super Deficit (กิน 1255 & เบิร์น +457 kcal)",
+      "caloriesEaten": 1255,
       "exerciseBurn": 457,
       "baseTdee": 2200,
       "tdee": 2657,
-      "deficitBurn": 1617,
-      "rawDeficit": -1617,
+      "deficitBurn": 1402,
+      "rawDeficit": -1402,
       "protein": 160,
       "workouts": [
         {
@@ -668,6 +668,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1795968972353,
+          "time": "23:16",
+          "name": "เบียร์สิงห์กระป๋องยาว 490ml",
+          "cal": 215,
+          "p": 0,
+          "c": 16,
+          "f": 0
+        },
         {
           "id": 1795956725831,
           "time": "19:52",
