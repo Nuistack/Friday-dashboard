@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-11-29T12:29:31.689Z",
+  "updatedAt": "2026-11-29T12:30:18.774Z",
   "updatedThai": "29 พ.ย. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1795955417525",
+      "name": "Iso soy baam",
+      "cal": 140,
+      "p": 30,
+      "c": 3,
+      "f": 1
+    },
     {
       "id": "f_1795938676971",
       "name": "Plant protien 31 g",
@@ -627,16 +635,25 @@
       "date": "2026-11-29",
       "dayName": "29 พ.ย. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 720 & เบิร์น +0 kcal)",
-      "caloriesEaten": 720,
+      "statusText": "✓ Super Deficit (กิน 860 & เบิร์น +0 kcal)",
+      "caloriesEaten": 860,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1480,
-      "rawDeficit": -1480,
-      "protein": 94,
+      "deficitBurn": 1340,
+      "rawDeficit": -1340,
+      "protein": 124,
       "workouts": [],
       "items": [
+        {
+          "id": 1795955417518,
+          "time": "19:30",
+          "name": "Iso soy baam",
+          "cal": 140,
+          "p": 30,
+          "c": 3,
+          "f": 1
+        },
         {
           "id": 1795938871010,
           "time": "14:54",
