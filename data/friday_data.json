@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-11-29T12:51:26.683Z",
+  "updatedAt": "2026-11-29T12:52:07.095Z",
   "updatedThai": "29 พ.ย. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1795956725839",
+      "name": "อกไก่",
+      "cal": 180,
+      "p": 36,
+      "c": 0,
+      "f": 2
+    },
     {
       "id": "f_1795955417525",
       "name": "Iso soy baam",
@@ -635,16 +643,25 @@
       "date": "2026-11-29",
       "dayName": "29 พ.ย. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 860 & เบิร์น +0 kcal)",
-      "caloriesEaten": 860,
+      "statusText": "✓ Super Deficit (กิน 1040 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1040,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1340,
-      "rawDeficit": -1340,
-      "protein": 124,
+      "deficitBurn": 1160,
+      "rawDeficit": -1160,
+      "protein": 160,
       "workouts": [],
       "items": [
+        {
+          "id": 1795956725831,
+          "time": "19:52",
+          "name": "อกไก่",
+          "cal": 180,
+          "p": 36,
+          "c": 0,
+          "f": 2
+        },
         {
           "id": 1795955417518,
           "time": "19:30",
