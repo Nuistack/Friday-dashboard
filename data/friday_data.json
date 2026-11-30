@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-11-30T15:35:58.767Z",
+  "updatedAt": "2026-11-30T16:51:02.760Z",
   "updatedThai": "30 พ.ย. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796057461364",
+      "name": "เบียร์สิงห์กระป๋องยาว",
+      "cal": 400,
+      "p": 4,
+      "c": 32,
+      "f": 0
+    },
     {
       "id": "f_1796052949376",
       "name": "เบียร์ช้าง 490 ml",
@@ -658,17 +666,26 @@
     {
       "date": "2026-11-30",
       "dayName": "30 พ.ย. (วันจันทร์ - วันนี้)",
-      "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1580 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1580,
+      "zone": "safe_deficit",
+      "statusText": "⚡ Safe Zone (กิน 1980 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1980,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 620,
-      "rawDeficit": -620,
-      "protein": 154,
+      "deficitBurn": 220,
+      "rawDeficit": -220,
+      "protein": 158,
       "workouts": [],
       "items": [
+        {
+          "id": 1796057461353,
+          "time": "23:51",
+          "name": "เบียร์สิงห์กระป๋องยาว",
+          "cal": 400,
+          "p": 4,
+          "c": 32,
+          "f": 0
+        },
         {
           "id": 1796052957536,
           "time": "22:35",
