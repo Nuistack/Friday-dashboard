@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:35:50.598Z",
+  "updatedAt": "2026-11-30T15:35:58.767Z",
   "updatedThai": "30 พ.ย. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -659,16 +659,25 @@
       "date": "2026-11-30",
       "dayName": "30 พ.ย. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1370 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1370,
+      "statusText": "✓ Super Deficit (กิน 1580 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1580,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 830,
-      "rawDeficit": -830,
-      "protein": 152,
+      "deficitBurn": 620,
+      "rawDeficit": -620,
+      "protein": 154,
       "workouts": [],
       "items": [
+        {
+          "id": 1796052957536,
+          "time": "22:35",
+          "name": "เบียร์ช้าง 490 ml",
+          "cal": 210,
+          "p": 2,
+          "c": 15,
+          "f": 0
+        },
         {
           "id": 1796052949368,
           "time": "22:35",
