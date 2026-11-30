@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-11-30T07:56:28.232Z",
+  "updatedAt": "2026-11-30T07:57:28.567Z",
   "updatedThai": "30 พ.ย. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796025447278",
+      "name": "ไก่ย่าง",
+      "cal": 390,
+      "p": 52,
+      "c": 0,
+      "f": 19
+    },
     {
       "id": "f_1795956725839",
       "name": "อกไก่",
@@ -643,16 +651,26 @@
       "date": "2026-11-30",
       "dayName": "30 พ.ย. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 390 & เบิร์น +0 kcal)",
+      "caloriesEaten": 390,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1810,
+      "rawDeficit": -1810,
+      "protein": 52,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1796025447269,
+          "time": "14:57",
+          "name": "ไก่ย่าง",
+          "cal": 390,
+          "p": 52,
+          "c": 0,
+          "f": 19
+        }
+      ]
     },
     {
       "date": "2026-11-29",
