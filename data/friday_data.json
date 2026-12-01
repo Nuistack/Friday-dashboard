@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-01T13:27:19.707Z",
+  "updatedAt": "2026-12-01T13:30:01.560Z",
   "updatedThai": "1 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796131800282",
+      "name": "ข้างเย็น",
+      "cal": 503,
+      "p": 48,
+      "c": 6,
+      "f": 25
+    },
     {
       "id": "f_1796057461364",
       "name": "เบียร์สิงห์กระป๋องยาว",
@@ -667,16 +675,25 @@
       "date": "2026-12-01",
       "dayName": "1 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 635 & เบิร์น +0 kcal)",
-      "caloriesEaten": 635,
+      "statusText": "✓ Super Deficit (กิน 1138 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1138,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1565,
-      "rawDeficit": -1565,
-      "protein": 106,
+      "deficitBurn": 1062,
+      "rawDeficit": -1062,
+      "protein": 154,
       "workouts": [],
       "items": [
+        {
+          "id": 1796131800276,
+          "time": "20:30",
+          "name": "ข้างเย็น",
+          "cal": 503,
+          "p": 48,
+          "c": 6,
+          "f": 25
+        },
         {
           "id": 1796131292194,
           "time": "20:21",
