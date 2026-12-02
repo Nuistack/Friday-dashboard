@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:28:43.614Z",
+  "updatedAt": "2026-12-02T12:29:28.486Z",
   "updatedThai": "2 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -526,6 +526,12 @@
   ],
   "workoutDatabase": [
     {
+      "name": "เดิน",
+      "duration": 30,
+      "cal": 170,
+      "cat": "คาร์ดิโอ"
+    },
+    {
       "name": "หลัง",
       "duration": 55,
       "cal": 182,
@@ -681,15 +687,22 @@
       "date": "2026-12-02",
       "dayName": "2 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1970 & เบิร์น +182 kcal)",
+      "statusText": "✓ Super Deficit (กิน 1970 & เบิร์น +352 kcal)",
       "caloriesEaten": 1970,
-      "exerciseBurn": 182,
+      "exerciseBurn": 352,
       "baseTdee": 2200,
-      "tdee": 2382,
-      "deficitBurn": 412,
-      "rawDeficit": -412,
+      "tdee": 2552,
+      "deficitBurn": 582,
+      "rawDeficit": -582,
       "protein": 163,
       "workouts": [
+        {
+          "id": "w_1796214567233",
+          "category": "คาร์ดิโอ",
+          "name": "เดิน",
+          "duration": 30,
+          "calBurn": 170
+        },
         {
           "id": "w_1796214522320",
           "category": "เวท",
