@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:37:46.890Z",
+  "updatedAt": "2026-12-02T09:38:36.801Z",
   "updatedThai": "2 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -675,16 +675,26 @@
       "date": "2026-12-02",
       "dayName": "2 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 530 & เบิร์น +0 kcal)",
+      "caloriesEaten": 530,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1670,
+      "rawDeficit": -1670,
+      "protein": 54,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1796204315544,
+          "time": "16:38",
+          "name": "ข้าวมันไก่",
+          "cal": 530,
+          "p": 54,
+          "c": 32,
+          "f": 16
+        }
+      ]
     },
     {
       "date": "2026-12-01",
