@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-03T04:46:04.785Z",
+  "updatedAt": "2026-12-03T04:46:53.268Z",
   "updatedThai": "3 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796273212006",
+      "name": "ข้าว",
+      "cal": 690,
+      "p": 89,
+      "c": 25,
+      "f": 23.5
+    },
     {
       "id": "f_1796131800282",
       "name": "ข้างเย็น",
@@ -687,16 +695,26 @@
       "date": "2026-12-03",
       "dayName": "3 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 690 & เบิร์น +0 kcal)",
+      "caloriesEaten": 690,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1510,
+      "rawDeficit": -1510,
+      "protein": 89,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1796273211998,
+          "time": "11:46",
+          "name": "ข้าว",
+          "cal": 690,
+          "p": 89,
+          "c": 25,
+          "f": 23.5
+        }
+      ]
     },
     {
       "date": "2026-12-02",
