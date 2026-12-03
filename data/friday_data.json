@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-03T13:13:37.549Z",
+  "updatedAt": "2026-12-03T13:14:18.012Z",
   "updatedThai": "3 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796303656734",
+      "name": "ไอ้ติม",
+      "cal": 250,
+      "p": 8,
+      "c": 70,
+      "f": 28
+    },
     {
       "id": "f_1796302552727",
       "name": "Sushiro",
@@ -702,17 +710,26 @@
     {
       "date": "2026-12-03",
       "dayName": "3 ธ.ค. (วันพฤหัสบดี - วันนี้)",
-      "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1605 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1605,
+      "zone": "safe_deficit",
+      "statusText": "⚡ Safe Zone (กิน 1855 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1855,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 595,
-      "rawDeficit": -595,
-      "protein": 164,
+      "deficitBurn": 345,
+      "rawDeficit": -345,
+      "protein": 172,
       "workouts": [],
       "items": [
+        {
+          "id": 1796303656723,
+          "time": "20:14",
+          "name": "ไอ้ติม",
+          "cal": 250,
+          "p": 8,
+          "c": 70,
+          "f": 28
+        },
         {
           "id": 1796302552719,
           "time": "19:55",
