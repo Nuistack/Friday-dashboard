@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-04T16:14:41.792Z",
+  "updatedAt": "2026-12-04T16:15:00.230Z",
   "updatedThai": "4 ธ.ค. (วันศุกร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796400899005",
+      "name": "ขนมหวาน",
+      "cal": 500,
+      "p": 5,
+      "c": 50,
+      "f": 20
+    },
     {
       "id": "f_1796303656734",
       "name": "ไอ้ติม",
@@ -711,16 +719,25 @@
       "date": "2026-12-04",
       "dayName": "4 ธ.ค. (วันศุกร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1250 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1250,
+      "statusText": "✓ Super Deficit (กิน 1750 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1750,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 950,
-      "rawDeficit": -950,
-      "protein": 85,
+      "deficitBurn": 450,
+      "rawDeficit": -450,
+      "protein": 90,
       "workouts": [],
       "items": [
+        {
+          "id": 1796400898999,
+          "time": "23:14",
+          "name": "ขนมหวาน",
+          "cal": 500,
+          "p": 5,
+          "c": 50,
+          "f": 20
+        },
         {
           "id": 1796386630499,
           "time": "19:17",
