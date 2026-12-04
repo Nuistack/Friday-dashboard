@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:15:10.779Z",
+  "updatedAt": "2026-12-04T16:15:15.552Z",
   "updatedThai": "4 ธ.ค. (วันศุกร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -718,17 +718,26 @@
     {
       "date": "2026-12-04",
       "dayName": "4 ธ.ค. (วันศุกร์ - วันนี้)",
-      "zone": "safe_deficit",
-      "statusText": "⚡ Safe Zone (กิน 1980 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1980,
+      "zone": "surplus",
+      "statusText": "⚠️ Surplus เกิน TDEE (+10 kcal)",
+      "caloriesEaten": 2210,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 220,
-      "rawDeficit": -220,
-      "protein": 91,
+      "deficitBurn": -10,
+      "rawDeficit": 10,
+      "protein": 92,
       "workouts": [],
       "items": [
+        {
+          "id": 1796400914330,
+          "time": "23:15",
+          "name": "เบียร์สิงห์ 620 ml",
+          "cal": 230,
+          "p": 1,
+          "c": 15,
+          "f": 0
+        },
         {
           "id": 1796400909547,
           "time": "23:15",
