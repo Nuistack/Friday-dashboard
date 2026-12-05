@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-05T13:35:15.278Z",
+  "updatedAt": "2026-12-05T13:36:47.085Z",
   "updatedThai": "5 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796477805806",
+      "name": "โรตี",
+      "cal": 700,
+      "p": 12,
+      "c": 85,
+      "f": 40
+    },
     {
       "id": "f_1796400899005",
       "name": "ขนมหวาน",
@@ -719,16 +727,25 @@
       "date": "2026-12-05",
       "dayName": "5 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1040 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1040,
+      "statusText": "✓ Super Deficit (กิน 1740 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1740,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1160,
-      "rawDeficit": -1160,
-      "protein": 120,
+      "deficitBurn": 460,
+      "rawDeficit": -460,
+      "protein": 132,
       "workouts": [],
       "items": [
+        {
+          "id": 1796477805793,
+          "time": "20:36",
+          "name": "โรตี",
+          "cal": 700,
+          "p": 12,
+          "c": 85,
+          "f": 40
+        },
         {
           "id": 1796477714048,
           "time": "20:35",
