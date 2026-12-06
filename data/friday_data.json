@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:57:03.332Z",
+  "updatedAt": "2026-12-06T10:58:46.625Z",
   "updatedThai": "6 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -727,15 +727,23 @@
       "date": "2026-12-06",
       "dayName": "6 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1065 & เบิร์น +0 kcal)",
+      "statusText": "✓ Super Deficit (กิน 1065 & เบิร์น +278 kcal)",
       "caloriesEaten": 1065,
-      "exerciseBurn": 0,
+      "exerciseBurn": 278,
       "baseTdee": 2200,
-      "tdee": 2200,
-      "deficitBurn": 1135,
-      "rawDeficit": -1135,
+      "tdee": 2478,
+      "deficitBurn": 1413,
+      "rawDeficit": -1413,
       "protein": 113.5,
-      "workouts": [],
+      "workouts": [
+        {
+          "id": "w_1796554725330",
+          "category": "เวท",
+          "name": "อก ไหล่ หลังแขน",
+          "duration": 70,
+          "calBurn": 278
+        }
+      ],
       "items": [
         {
           "id": 1796554622079,
