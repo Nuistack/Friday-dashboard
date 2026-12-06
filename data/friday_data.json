@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:11:29.911Z",
+  "updatedAt": "2026-12-06T16:11:41.652Z",
   "updatedThai": "6 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -735,14 +735,14 @@
       "date": "2026-12-06",
       "dayName": "6 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "safe_deficit",
-      "statusText": "⚡ Safe Zone (กิน 2210 & เบิร์น +278 kcal)",
-      "caloriesEaten": 2210,
+      "statusText": "⚡ Safe Zone (กิน 2440 & เบิร์น +278 kcal)",
+      "caloriesEaten": 2440,
       "exerciseBurn": 278,
       "baseTdee": 2200,
       "tdee": 2478,
-      "deficitBurn": 268,
-      "rawDeficit": -268,
-      "protein": 155.5,
+      "deficitBurn": 38,
+      "rawDeficit": -38,
+      "protein": 157.5,
       "workouts": [
         {
           "id": "w_1796554725330",
@@ -753,6 +753,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1796573500419,
+          "time": "23:11",
+          "name": "ช้าง cold brew 620 ml",
+          "cal": 230,
+          "p": 2,
+          "c": 16,
+          "f": 0
+        },
         {
           "id": 1796573488639,
           "time": "23:11",
