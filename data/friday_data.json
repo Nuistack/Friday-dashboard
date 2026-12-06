@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:16:38.825Z",
+  "updatedAt": "2026-12-06T18:17:17.854Z",
   "updatedThai": "7 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -2741,14 +2741,14 @@
       "date": "2026-11-07",
       "dayName": "7 พ.ย. (วันเสาร์)",
       "zone": "safe_deficit",
-      "statusText": "⚡ Safe Zone (เบิร์นเวท 495 kcal)",
-      "caloriesEaten": 2705,
+      "statusText": "⚡ Safe Zone (กิน 2560 & เบิร์น +495 kcal)",
+      "caloriesEaten": 2560,
       "exerciseBurn": 495,
       "baseTdee": 2150,
       "tdee": 2645,
-      "deficitBurn": -60,
-      "rawDeficit": 60,
-      "protein": 166,
+      "deficitBurn": 85,
+      "rawDeficit": -85,
+      "protein": 153.5,
       "workouts": [
         {
           "id": "w6",
@@ -2759,6 +2759,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1796581036635,
+          "time": "01:17",
+          "name": "เบียร",
+          "cal": 450,
+          "p": 0,
+          "c": 0,
+          "f": 0
+        },
         {
           "time": "23:14",
           "name": "🍺 เบียร์ NAD NAP Lager 490ml (1 กระป๋อง)",
