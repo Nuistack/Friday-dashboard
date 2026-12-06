@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-06T16:10:20.574Z",
+  "updatedAt": "2026-12-06T16:11:29.911Z",
   "updatedThai": "6 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796573488649",
+      "name": "ช้าง cold brew 620 ml",
+      "cal": 230,
+      "p": 2,
+      "c": 16,
+      "f": 0
+    },
     {
       "id": "f_1796477805806",
       "name": "โรตี",
@@ -726,15 +734,15 @@
     {
       "date": "2026-12-06",
       "dayName": "6 ธ.ค. (วันอาทิตย์ - วันนี้)",
-      "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1980 & เบิร์น +278 kcal)",
-      "caloriesEaten": 1980,
+      "zone": "safe_deficit",
+      "statusText": "⚡ Safe Zone (กิน 2210 & เบิร์น +278 kcal)",
+      "caloriesEaten": 2210,
       "exerciseBurn": 278,
       "baseTdee": 2200,
       "tdee": 2478,
-      "deficitBurn": 498,
-      "rawDeficit": -498,
-      "protein": 153.5,
+      "deficitBurn": 268,
+      "rawDeficit": -268,
+      "protein": 155.5,
       "workouts": [
         {
           "id": "w_1796554725330",
@@ -745,6 +753,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1796573488639,
+          "time": "23:11",
+          "name": "ช้าง cold brew 620 ml",
+          "cal": 230,
+          "p": 2,
+          "c": 16,
+          "f": 0
+        },
         {
           "id": 1796559326825,
           "time": "19:15",
