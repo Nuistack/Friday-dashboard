@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-07T08:29:04.580Z",
+  "updatedAt": "2026-12-07T08:29:39.210Z",
   "updatedThai": "7 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796632177968",
+      "name": "ข้าวไก่กระเทียม",
+      "cal": 445,
+      "p": 38,
+      "c": 32,
+      "f": 15
+    },
     {
       "id": "f_1796573488649",
       "name": "ช้าง cold brew 620 ml",
@@ -735,16 +743,26 @@
       "date": "2026-12-07",
       "dayName": "7 ธ.ค. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 445 & เบิร์น +0 kcal)",
+      "caloriesEaten": 445,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1755,
+      "rawDeficit": -1755,
+      "protein": 38,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1796632177959,
+          "time": "15:29",
+          "name": "ข้าวไก่กระเทียม",
+          "cal": 445,
+          "p": 38,
+          "c": 32,
+          "f": 15
+        }
+      ]
     },
     {
       "date": "2026-12-06",
