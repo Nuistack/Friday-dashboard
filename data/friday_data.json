@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:19:12.261Z",
+  "updatedAt": "2026-12-07T14:19:50.592Z",
   "updatedThai": "7 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -743,16 +743,25 @@
       "date": "2026-12-07",
       "dayName": "7 ธ.ค. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 585 & เบิร์น +0 kcal)",
-      "caloriesEaten": 585,
+      "statusText": "✓ Super Deficit (กิน 1395 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1395,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1615,
-      "rawDeficit": -1615,
-      "protein": 71,
+      "deficitBurn": 805,
+      "rawDeficit": -805,
+      "protein": 134,
       "workouts": [],
       "items": [
+        {
+          "id": 1796653189337,
+          "time": "21:19",
+          "name": "ข้าวเยน",
+          "cal": 810,
+          "p": 63,
+          "c": 43,
+          "f": 43
+        },
         {
           "id": 1796632882584,
           "time": "15:41",
