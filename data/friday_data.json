@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-08T09:45:20.829Z",
+  "updatedAt": "2026-12-08T09:46:26.391Z",
   "updatedThai": "8 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796723185092",
+      "name": "ไก่ กลางวัน",
+      "cal": 400,
+      "p": 48,
+      "c": 3,
+      "f": 20
+    },
     {
       "id": "f_1796632177968",
       "name": "ข้าวไก่กระเทียม",
@@ -743,16 +751,26 @@
       "date": "2026-12-08",
       "dayName": "8 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 400 & เบิร์น +0 kcal)",
+      "caloriesEaten": 400,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1800,
+      "rawDeficit": -1800,
+      "protein": 48,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1796723185080,
+          "time": "16:46",
+          "name": "ไก่ กลางวัน",
+          "cal": 400,
+          "p": 48,
+          "c": 3,
+          "f": 20
+        }
+      ]
     },
     {
       "date": "2026-12-07",
