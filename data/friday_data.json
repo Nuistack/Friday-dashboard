@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:18:25.792Z",
+  "updatedAt": "2026-12-08T14:19:42.878Z",
   "updatedThai": "8 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -598,6 +598,12 @@
   ],
   "workoutDatabase": [
     {
+      "name": "คาดิโอ",
+      "duration": 30,
+      "cal": 167,
+      "cat": "คาร์ดิโอ"
+    },
+    {
       "name": "เวท หลัง แขน",
       "duration": 60,
       "cal": 216,
@@ -765,15 +771,22 @@
       "date": "2026-12-08",
       "dayName": "8 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1475 & เบิร์น +216 kcal)",
+      "statusText": "✓ Super Deficit (กิน 1475 & เบิร์น +383 kcal)",
       "caloriesEaten": 1475,
-      "exerciseBurn": 216,
+      "exerciseBurn": 383,
       "baseTdee": 2200,
-      "tdee": 2416,
-      "deficitBurn": 941,
-      "rawDeficit": -941,
+      "tdee": 2583,
+      "deficitBurn": 1108,
+      "rawDeficit": -1108,
       "protein": 181.5,
       "workouts": [
+        {
+          "id": "w_1796739581627",
+          "category": "คาร์ดิโอ",
+          "name": "คาดิโอ",
+          "duration": 30,
+          "calBurn": 167
+        },
         {
           "id": "w_1796739504493",
           "category": "เวท",
