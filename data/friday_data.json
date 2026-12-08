@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:17:09.614Z",
+  "updatedAt": "2026-12-08T14:18:25.792Z",
   "updatedThai": "8 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -598,6 +598,12 @@
   ],
   "workoutDatabase": [
     {
+      "name": "เวท หลัง แขน",
+      "duration": 60,
+      "cal": 216,
+      "cat": "เวท"
+    },
+    {
       "name": "เดิน",
       "duration": 30,
       "cal": 170,
@@ -759,15 +765,23 @@
       "date": "2026-12-08",
       "dayName": "8 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1475 & เบิร์น +0 kcal)",
+      "statusText": "✓ Super Deficit (กิน 1475 & เบิร์น +216 kcal)",
       "caloriesEaten": 1475,
-      "exerciseBurn": 0,
+      "exerciseBurn": 216,
       "baseTdee": 2200,
-      "tdee": 2200,
-      "deficitBurn": 725,
-      "rawDeficit": -725,
+      "tdee": 2416,
+      "deficitBurn": 941,
+      "rawDeficit": -941,
       "protein": 181.5,
-      "workouts": [],
+      "workouts": [
+        {
+          "id": "w_1796739504493",
+          "category": "เวท",
+          "name": "เวท หลัง แขน",
+          "duration": 60,
+          "calBurn": 216
+        }
+      ],
       "items": [
         {
           "id": 1796739428337,
