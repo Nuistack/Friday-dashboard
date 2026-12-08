@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-08T14:16:34.432Z",
+  "updatedAt": "2026-12-08T14:17:09.614Z",
   "updatedThai": "8 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796739428346",
+      "name": "บ้าบิ่น",
+      "cal": 230,
+      "p": 3.5,
+      "c": 30,
+      "f": 10
+    },
     {
       "id": "f_1796723185092",
       "name": "ไก่ กลางวัน",
@@ -751,16 +759,25 @@
       "date": "2026-12-08",
       "dayName": "8 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1245 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1245,
+      "statusText": "✓ Super Deficit (กิน 1475 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1475,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 955,
-      "rawDeficit": -955,
-      "protein": 178,
+      "deficitBurn": 725,
+      "rawDeficit": -725,
+      "protein": 181.5,
       "workouts": [],
       "items": [
+        {
+          "id": 1796739428337,
+          "time": "21:17",
+          "name": "บ้าบิ่น",
+          "cal": 230,
+          "p": 3.5,
+          "c": 30,
+          "f": 10
+        },
         {
           "id": 1796738160350,
           "time": "20:56",
