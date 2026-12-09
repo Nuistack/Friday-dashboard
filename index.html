@@ -333,6 +333,9 @@
           </div>
         </div>
 
+        <!-- สรุปแยกตามกิจกรรมที่ทำวันนี้ -->
+        <div id="today-workouts-breakdown" class="space-y-1.5"></div>
+
         <!-- รายการออกกำลังกายที่ทำวันนี้ -->
         <div class="space-y-1.5 pt-1">
           <span class="text-xs font-bold text-slate-300 block">รายการกิจกรรมวันนี้:</span>
@@ -340,20 +343,34 @@
         </div>
       </div>
 
-      <!-- 6. CARD ปฏิทินความสำเร็จประจำเดือน (ต.ค. / พ.ย.) -->
+      <!-- 6. CARD ปฏิทินความสำเร็จประจำเดือน (เลือกเดือน / ปี ได้) -->
       <div class="bg-cyber-surface p-4 rounded-2xl border border-cyber-border space-y-3">
-        <div class="flex items-center justify-between">
+        <div class="flex items-center justify-between gap-2 flex-wrap">
           <div>
             <span class="text-sm font-black text-white block">📅 ปฏิทินความสำเร็จประจำเดือน</span>
             <span class="text-xs text-slate-400 block">&check; = ติ๊กถูกทำสำเร็จ &bull; แตะเพื่อดูรายละเอียด</span>
           </div>
-          <div class="flex items-center gap-1 bg-cyber-black p-1 rounded-xl border border-cyber-border">
-            <button id="btn-cal-oct" class="px-2.5 py-1 rounded-lg text-slate-400 font-bold text-xs hover:text-white transition-all">
-              ต.ค.
-            </button>
-            <button id="btn-cal-nov" class="px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold text-xs transition-all">
-              พ.ย.
-            </button>
+          <div class="flex items-center gap-1.5 bg-cyber-black p-1 rounded-xl border border-cyber-border">
+            <select id="cal-month-select" aria-label="เลือกเดือน" class="bg-cyber-card text-white font-bold text-xs rounded-lg px-2 py-1 border border-cyber-border/80 focus:outline-none focus:border-cyber-cyan">
+              <option value="1">ม.ค.</option>
+              <option value="2">ก.พ.</option>
+              <option value="3">มี.ค.</option>
+              <option value="4">เม.ย.</option>
+              <option value="5">พ.ค.</option>
+              <option value="6">มิ.ย.</option>
+              <option value="7">ก.ค.</option>
+              <option value="8">ส.ค.</option>
+              <option value="9">ก.ย.</option>
+              <option value="10">ต.ค.</option>
+              <option value="11">พ.ย.</option>
+              <option value="12" selected>ธ.ค.</option>
+            </select>
+            <select id="cal-year-select" aria-label="เลือกปี พ.ศ." class="bg-cyber-card text-cyber-cyan font-bold text-xs rounded-lg px-2 py-1 border border-cyber-border/80 focus:outline-none focus:border-cyber-cyan font-num">
+              <option value="2025">2568 (68)</option>
+              <option value="2026" selected>2569 (69)</option>
+              <option value="2027">2570 (70)</option>
+              <option value="2028">2571 (71)</option>
+            </select>
           </div>
         </div>
 
@@ -370,9 +387,9 @@
           <div class="grid grid-cols-7 gap-1 text-xs text-center" id="monthly-calendar-grid"></div>
         </div>
 
-        <div class="flex items-center justify-between text-xs bg-cyber-black p-2.5 rounded-xl border border-cyber-border">
-          <span class="text-slate-300">อัตราสำเร็จ: <span class="text-emerald-400 font-bold font-num">78.5% (11/14 วัน)</span></span>
-          <span class="text-slate-300">Deficit รวม: <span class="text-cyber-cyan font-bold font-num">-8,450 kcal</span> (~1.1 kg ไขมัน)</span>
+        <div class="flex items-center justify-between text-xs bg-cyber-black p-2.5 rounded-xl border border-cyber-border gap-2 flex-wrap">
+          <span class="text-slate-300">อัตราสำเร็จ: <span id="cal-win-rate" class="text-emerald-400 font-bold font-num">0% (0/0 วัน)</span></span>
+          <span class="text-slate-300">Deficit รวม: <span id="cal-total-deficit" class="text-cyber-cyan font-bold font-num">0 kcal</span></span>
         </div>
       </div>
 
@@ -1230,7 +1247,8 @@
 
     const state = {
       coins: 650,
-      calMonth: 'nov',
+      calYear: null,
+      calMonth: null,
       periodMode: 'recent7',
       selectedWorkoutCat: 'เวท',
       today: fullHistoricalLogs[0],
@@ -1393,6 +1411,9 @@
       state.today = todayLog;
       recalculateDayMetrics(state.today);
       saveToStorage();
+
+      if (!state.calYear) state.calYear = thai.yearCE;
+      if (!state.calMonth) state.calMonth = thai.monthIndex;
 
       // Update Header & UI Titles
       const headerTitle = document.getElementById('header-today-title');
@@ -1765,6 +1786,50 @@
       document.getElementById('sum-workout-time').innerText = totalWorkoutMins + ' นาที';
       document.getElementById('sum-workout-cal').innerText = '+' + totalWorkoutBurn.toLocaleString() + ' kcal';
 
+      // 6a. สรุปแยกตามกิจกรรมที่ทำวันนี้
+      const wBreakdown = document.getElementById('today-workouts-breakdown');
+      if (wBreakdown) {
+        wBreakdown.innerHTML = '';
+        if (state.today.workouts.length > 0) {
+          const grouped = {};
+          state.today.workouts.forEach(w => {
+            const actName = (w.name || 'กิจกรรมออกกำลังกาย').trim();
+            const cat = w.category || 'ออกกำลังกาย';
+            const key = `${cat}::${actName}`;
+            if (!grouped[key]) {
+              grouped[key] = { name: actName, category: cat, duration: 0, calBurn: 0, count: 0 };
+            }
+            grouped[key].duration += Number(w.duration || 0);
+            grouped[key].calBurn += Number(w.calBurn || 0);
+            grouped[key].count += 1;
+          });
+
+          const header = document.createElement('span');
+          header.className = 'text-xs font-bold text-emerald-400 block';
+          header.innerText = '📊 สรุปแยกตามกิจกรรม:';
+          wBreakdown.appendChild(header);
+
+          const gridWrap = document.createElement('div');
+          gridWrap.className = 'space-y-1.5';
+          Object.values(grouped).forEach(g => {
+            const row = document.createElement('div');
+            row.className = 'px-3 py-2 bg-cyber-black/90 rounded-xl border border-emerald-900/50 flex items-center justify-between text-xs gap-2';
+            row.innerHTML = `
+              <div class="flex items-center gap-2 min-w-0 flex-1">
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-emerald-950 text-emerald-300 border border-emerald-800 shrink-0">${g.category}</span>
+                <span class="font-bold text-white truncate">${g.name}${g.count > 1 ? ' <span class="text-emerald-400 font-num">(' + g.count + ' ครั้ง)</span>' : ''}</span>
+              </div>
+              <div class="flex items-center gap-2 shrink-0 font-num">
+                <span class="text-slate-300 font-bold">${g.duration} นาที</span>
+                <span class="text-emerald-300 font-extrabold">+${g.calBurn.toLocaleString()} kcal</span>
+              </div>
+            `;
+            gridWrap.appendChild(row);
+          });
+          wBreakdown.appendChild(gridWrap);
+        }
+      }
+
       const wList = document.getElementById('today-workouts-list');
       wList.innerHTML = '';
 
@@ -1800,7 +1865,7 @@
     function refreshAllViews() {
       saveToStorage();
       renderDashboard();
-      renderMonthlyCalendar(state.calMonth);
+      renderMonthlyCalendar(state.calYear, state.calMonth);
       renderAllFoodHistory();
       initChart(state.periodMode);
     }
@@ -1819,113 +1884,112 @@
 
     
     // ==================== CALENDAR ENGINE ====================
-    function renderMonthlyCalendar(month = state.calMonth) {
-      state.calMonth = month;
+    function renderMonthlyCalendar(yearCE = state.calYear, monthIndex = state.calMonth) {
+      const thai = getThaiDate();
+      yearCE = Number(yearCE) || thai.yearCE;
+      monthIndex = Number(monthIndex) || thai.monthIndex;
+      state.calYear = yearCE;
+      state.calMonth = monthIndex;
+
+      const monthSel = document.getElementById('cal-month-select');
+      const yearSel = document.getElementById('cal-year-select');
+      if (monthSel) monthSel.value = String(monthIndex);
+      if (yearSel) {
+        if (![...yearSel.options].some(o => Number(o.value) === yearCE)) {
+          const opt = document.createElement('option');
+          const be = yearCE + 543;
+          opt.value = String(yearCE);
+          opt.text = `${be} (${String(be).slice(-2)})`;
+          yearSel.appendChild(opt);
+        }
+        yearSel.value = String(yearCE);
+      }
+
       const grid = document.getElementById('monthly-calendar-grid');
+      if (!grid) return;
       grid.innerHTML = '';
 
-      const btnOct = document.getElementById('btn-cal-oct');
-      const btnNov = document.getElementById('btn-cal-nov');
-      if (month === 'oct') {
-        btnOct.className = 'px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold text-xs transition-all shadow-md shadow-cyan-500/20';
-        btnNov.className = 'px-2.5 py-1 rounded-lg text-slate-400 font-bold text-xs hover:text-white transition-all';
-        renderOctoberGrid(grid);
-      } else {
-        btnNov.className = 'px-2.5 py-1 rounded-lg bg-cyan-600 text-white font-bold text-xs transition-all shadow-md shadow-cyan-500/20';
-        btnOct.className = 'px-2.5 py-1 rounded-lg text-slate-400 font-bold text-xs hover:text-white transition-all';
-        renderNovemberGrid(grid);
-      }
-    }
+      const thaiMonths = ['', 'ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
+      const monthName = thaiMonths[monthIndex] || '';
+      const shortBE = String(yearCE + 543).slice(-2);
 
-    function renderOctoberGrid(grid) {
-      for (let i = 0; i < 4; i++) {
+      const firstDayOfWeek = new Date(yearCE, monthIndex - 1, 1).getDay(); // 0=Sun..6=Sat
+      const daysInMonth = new Date(yearCE, monthIndex, 0).getDate();
+      const prevMonthDays = new Date(yearCE, monthIndex - 1, 0).getDate();
+
+      // Dimmed leading days from previous month
+      for (let i = firstDayOfWeek - 1; i >= 0; i--) {
         const blank = document.createElement('div');
         blank.className = 'p-1 min-h-[46px] opacity-20 text-xs text-slate-600 flex items-center justify-center';
-        blank.innerText = (27 + i);
+        blank.innerText = prevMonthDays - i;
         grid.appendChild(blank);
       }
 
-      for (let day = 1; day <= 27; day++) {
-        const btn = document.createElement('button');
-        btn.className = 'p-1 rounded-lg border border-cyber-border/40 bg-cyber-card/30 flex flex-col items-center justify-between min-h-[46px] text-xs hover:border-slate-500 transition-colors';
-        btn.innerHTML = `<span class="text-slate-400 font-bold">${day}</span><span class="text-[9px] text-slate-600">ซ้อม</span>`;
-        btn.onclick = () => showToast(`${day} ต.ค. 2026: บันทึกช่วงเตรียมตัวก่อนวัด InBody`);
-        grid.appendChild(btn);
-      }
+      const monthPrefix = `${yearCE}-${String(monthIndex).padStart(2, '0')}-`;
 
-      const octRecords = {
-        28: { type: 'inbody', badge: '🧬 -580' },
-        29: { type: 'super', badge: '✓ -620' },
-        30: { type: 'super', badge: '✓ -640' },
-        31: { type: 'safe', badge: '⚡ -250' }
-      };
-
-      for (let day = 28; day <= 31; day++) {
-        const rec = octRecords[day];
+      for (let day = 1; day <= daysInMonth; day++) {
+        const dateStr = `${monthPrefix}${String(day).padStart(2, '0')}`;
+        const log = fullHistoricalLogs.find(d => d.date === dateStr);
         const btn = document.createElement('button');
         btn.className = 'p-1 rounded-lg border flex flex-col items-center justify-between min-h-[46px] text-xs active:scale-95 transition-transform';
 
-        if (rec.type === 'inbody') {
-          btn.className += ' bg-cyan-950/80 border-cyan-500 text-cyan-300 ring-1 ring-cyan-500/60 glow-cyan';
-          btn.innerHTML = `<span class="font-extrabold text-white text-sm">${day}</span><span class="text-[9px] text-cyan-300 font-bold">${rec.badge}</span>`;
-        } else if (rec.type === 'super') {
-          btn.className += ' bg-emerald-950/80 border-emerald-600 text-emerald-300';
-          btn.innerHTML = `<span class="font-bold text-white text-sm">${day}</span><span class="text-[9px] text-emerald-400 font-bold">${rec.badge}</span>`;
-        } else {
-          btn.className += ' bg-amber-950/70 border-amber-600 text-amber-300';
-          btn.innerHTML = `<span class="font-bold text-white text-sm">${day}</span><span class="text-[9px] text-amber-400 font-bold">${rec.badge}</span>`;
-        }
-
-        btn.onclick = () => openDayDetailsModal(`2026-10-${day}`);
-        grid.appendChild(btn);
-      }
-    }
-
-        function renderNovemberGrid(grid) {
-      const thai = getThaiDate();
-      const currentDay = thai.dayNum; // e.g. 11
-
-      for (let day = 1; day <= 30; day++) {
-        const btn = document.createElement('button');
-        btn.className = 'p-1 rounded-lg border flex flex-col items-center justify-between min-h-[46px] text-xs active:scale-95 transition-transform';
-        const dateStr = `2026-11-${String(day).padStart(2, '0')}`;
-
-        if (day === currentDay) {
-          // TODAY in Thailand
+        if (dateStr === thai.isoDate) {
           btn.className += ' bg-cyan-950/90 border-cyan-400 text-cyan-300 ring-1 ring-cyan-400 glow-cyan';
           btn.innerHTML = `<span class="font-extrabold text-white text-sm">${day}</span><span class="text-[9px] text-cyber-cyan font-bold">วันนี้</span>`;
           btn.onclick = () => openDayDetailsModal(dateStr);
-        } else if (day < currentDay) {
-          // PAST DAYS
-          const log = fullHistoricalLogs.find(d => d.date === dateStr);
-          if (log) {
-            let badgeText = '';
-            let btnClass = '';
-            if (log.deficitBurn >= 400) {
-              btnClass = ' bg-emerald-950/80 border-emerald-600 text-emerald-300';
-              badgeText = `✓ -${Math.abs(log.deficitBurn).toLocaleString()}`;
-            } else if (log.deficitBurn >= 0) {
-              btnClass = ' bg-amber-950/70 border-amber-600 text-amber-300';
-              badgeText = `⚡ -${Math.abs(log.deficitBurn).toLocaleString()}`;
-            } else {
-              btnClass = ' bg-rose-950/70 border-rose-700 text-rose-300';
-              badgeText = `⚠️ +${Math.abs(log.deficitBurn).toLocaleString()}`;
-            }
-            btn.className += btnClass;
-            btn.innerHTML = `<span class="font-bold text-slate-200 text-sm">${day}</span><span class="text-[8px] font-num font-bold">${badgeText}</span>`;
-            btn.onclick = () => openDayDetailsModal(dateStr);
+        } else if (log) {
+          recalculateDayMetrics(log);
+          const hasInBody = dateStr === '2026-10-28' || (log.items && log.items.some(i => i.name && i.name.includes('InBody')));
+          let badgeText = '';
+          let btnClass = '';
+          if (hasInBody) {
+            btnClass = ' bg-cyan-950/80 border-cyan-500 text-cyan-300 ring-1 ring-cyan-500/60 glow-cyan';
+            badgeText = `🧬 -${Math.abs(log.deficitBurn).toLocaleString()}`;
+          } else if (log.deficitBurn >= 400) {
+            btnClass = ' bg-emerald-950/80 border-emerald-600 text-emerald-300';
+            badgeText = `✓ -${Math.abs(log.deficitBurn).toLocaleString()}`;
+          } else if (log.deficitBurn >= 0) {
+            btnClass = ' bg-amber-950/70 border-amber-600 text-amber-300';
+            badgeText = `⚡ -${Math.abs(log.deficitBurn).toLocaleString()}`;
           } else {
-            btn.className += ' bg-cyber-card/30 border-cyber-border text-slate-500';
-            btn.innerHTML = `<span class="font-bold">${day}</span><span class="text-[8px] text-slate-600">-</span>`;
-            btn.onclick = () => showToast(`${day} พ.ย. 2026: ไม่มีบันทึก`);
+            btnClass = ' bg-rose-950/70 border-rose-700 text-rose-300';
+            badgeText = `⚠️ +${Math.abs(log.deficitBurn).toLocaleString()}`;
           }
-        } else {
-          // FUTURE DAYS
+          btn.className += btnClass;
+          btn.innerHTML = `<span class="font-bold text-slate-200 text-sm">${day}</span><span class="text-[8px] font-num font-bold">${badgeText}</span>`;
+          btn.onclick = () => openDayDetailsModal(dateStr);
+        } else if (yearCE === 2026 && monthIndex === 10 && day <= 27) {
+          btn.className += ' border-cyber-border/40 bg-cyber-card/30 text-slate-400 hover:border-slate-500';
+          btn.innerHTML = `<span class="text-slate-400 font-bold">${day}</span><span class="text-[9px] text-slate-600">ซ้อม</span>`;
+          btn.onclick = () => showToast(`${day} ต.ค. 69: บันทึกช่วงเตรียมตัวก่อนวัด InBody`);
+        } else if (dateStr < thai.isoDate) {
           btn.className += ' bg-cyber-card/30 border-cyber-border text-slate-500';
           btn.innerHTML = `<span class="font-bold">${day}</span><span class="text-[8px] text-slate-600">-</span>`;
-          btn.onclick = () => showToast(`${day} พ.ย. 2026: โควตารายวัน 1,900 kcal`);
+          btn.onclick = () => showToast(`${day} ${monthName} ${shortBE}: ไม่มีบันทึก`);
+        } else {
+          btn.className += ' bg-cyber-card/30 border-cyber-border text-slate-500';
+          btn.innerHTML = `<span class="font-bold">${day}</span><span class="text-[8px] text-slate-600">-</span>`;
+          btn.onclick = () => showToast(`${day} ${monthName} ${shortBE}: โควตารายวัน 1,900 kcal`);
         }
         grid.appendChild(btn);
+      }
+
+      // Monthly summary stats
+      const monthLogs = fullHistoricalLogs.filter(d => d.date && d.date.startsWith(monthPrefix));
+      const totalDays = monthLogs.length;
+      const successDays = monthLogs.filter(d => (d.deficitBurn || 0) >= 0).length;
+      const totalDeficit = monthLogs.reduce((acc, d) => acc + Number(d.deficitBurn || 0), 0);
+
+      const winRateEl = document.getElementById('cal-win-rate');
+      if (winRateEl) {
+        const pct = totalDays > 0 ? ((successDays / totalDays) * 100).toFixed(1) : '0.0';
+        winRateEl.innerText = `${pct}% (${successDays}/${totalDays} วัน)`;
+      }
+      const totalDefEl = document.getElementById('cal-total-deficit');
+      if (totalDefEl) {
+        const sign = totalDeficit >= 0 ? '-' : '+';
+        const fatKg = (Math.abs(totalDeficit) / 7700).toFixed(1);
+        totalDefEl.innerText = `${sign}${Math.abs(totalDeficit).toLocaleString()} kcal (~${fatKg} kg ไขมัน)`;
       }
     }
 
@@ -2344,7 +2408,7 @@
       syncThaiDateTime();
       updateDatalists();
       renderDashboard();
-      renderMonthlyCalendar('nov');
+      renderMonthlyCalendar(state.calYear, state.calMonth);
       initChart('recent7');
       renderAllFoodHistory();
       renderShop();
@@ -2371,15 +2435,19 @@
         });
       });
 
-      // Calendar Month Switches
-      document.getElementById('btn-cal-oct').addEventListener('click', () => {
-        renderMonthlyCalendar('oct');
-        showToast('สลับดูปฏิทิน: ตุลาคม 2026');
-      });
-      document.getElementById('btn-cal-nov').addEventListener('click', () => {
-        renderMonthlyCalendar('nov');
-        showToast('สลับดูปฏิทิน: พฤศจิกายน 2026');
-      });
+      // Calendar Month & Year Selectors
+      const calMonthSel = document.getElementById('cal-month-select');
+      const calYearSel = document.getElementById('cal-year-select');
+      function handleCalendarSelectChange() {
+        const y = parseInt(calYearSel.value, 10);
+        const m = parseInt(calMonthSel.value, 10);
+        renderMonthlyCalendar(y, m);
+        const mText = calMonthSel.options[calMonthSel.selectedIndex]?.text || '';
+        const yText = calYearSel.options[calYearSel.selectedIndex]?.text || '';
+        showToast(`สลับดูปฏิทิน: ${mText} ${yText}`);
+      }
+      if (calMonthSel) calMonthSel.addEventListener('change', handleCalendarSelectChange);
+      if (calYearSel) calYearSel.addEventListener('change', handleCalendarSelectChange);
 
       
       // Add Food inside Day Details Modal (Today or Past Day)
@@ -2616,29 +2684,48 @@
         showToast(`บันทึก "${name}" และเซฟลงคลังเรียบร้อย`);
       });
 
-      // Food DB Modal
+      // Food DB Modal (Search + Select + Delete)
       const modalDb = document.getElementById('modal-food-db');
+      const foodDbSearchInput = document.getElementById('food-db-search-input');
+
       document.getElementById('btn-open-food-db').addEventListener('click', () => {
         modalDb.classList.remove('hidden');
-        renderFoodDbList();
+        const q = foodDbSearchInput ? foodDbSearchInput.value.trim().toLowerCase() : '';
+        renderFoodDbList(q);
       });
       document.getElementById('btn-close-food-db').addEventListener('click', () => modalDb.classList.add('hidden'));
+
+      if (foodDbSearchInput) {
+        foodDbSearchInput.addEventListener('input', (e) => {
+          renderFoodDbList(e.target.value.trim().toLowerCase());
+        });
+      }
 
       function renderFoodDbList(filter = '') {
         const list = document.getElementById('food-db-items-list');
         list.innerHTML = '';
-        const filtered = filter ? foodDatabase.filter(x => x.name.toLowerCase().includes(filter)) : foodDatabase;
+        const filtered = filter ? foodDatabase.filter(x => (x.name || '').toLowerCase().includes(filter)) : foodDatabase;
+        if (filtered.length === 0) {
+          list.innerHTML = '<div class="py-6 text-center text-xs text-slate-500">ไม่พบรายการอาหารในคลัง</div>';
+          return;
+        }
         filtered.forEach(it => {
           const row = document.createElement('div');
-          row.className = 'p-2.5 flex items-center justify-between hover:bg-cyber-card cursor-pointer';
+          row.className = 'p-2.5 flex items-center justify-between gap-2 hover:bg-cyber-card cursor-pointer rounded-lg transition-colors';
+          row.onclick = () => selectFromDb(it.id);
           row.innerHTML = `
-            <div>
-              <span class="font-bold text-white text-xs">${it.name}</span>
+            <div class="min-w-0 flex-1">
+              <span class="font-bold text-white text-xs block truncate">${it.name}</span>
               <span class="text-xs text-slate-400 block">P ${it.p}g &bull; C ${it.c}g &bull; F ${it.f}g</span>
             </div>
-            <button class="px-2.5 py-1 rounded bg-cyan-600/30 text-cyan-300 font-bold text-xs" onclick="selectFromDb('${it.id}')">
-              ${it.cal} kcal
-            </button>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" class="px-2.5 py-1 rounded-lg bg-cyan-600/30 hover:bg-cyan-600/50 text-cyan-300 font-bold text-xs font-num" onclick="event.stopPropagation(); selectFromDb('${it.id}')">
+                ${it.cal} kcal
+              </button>
+              <button type="button" class="px-2 py-1 rounded-lg bg-rose-950/70 hover:bg-rose-700 text-rose-400 hover:text-white font-bold text-xs border border-rose-900/60" onclick="event.stopPropagation(); deleteFromDb('${it.id}')">
+                🗑️ ลบ
+              </button>
+            </div>
           `;
           list.appendChild(row);
         });
@@ -2654,6 +2741,19 @@
           fInp.value = item.f;
           modalDb.classList.add('hidden');
           showToast(`เลือก "${item.name}" เรียบร้อย`);
+        }
+      };
+
+      window.deleteFromDb = function(id) {
+        const idx = foodDatabase.findIndex(x => x.id === id);
+        if (idx !== -1) {
+          const removed = foodDatabase[idx];
+          foodDatabase.splice(idx, 1);
+          saveToStorage();
+          updateDatalists();
+          const q = foodDbSearchInput ? foodDbSearchInput.value.trim().toLowerCase() : '';
+          renderFoodDbList(q);
+          showToast(`ลบ "${removed.name}" ออกจากคลังแล้ว`);
         }
       };
 
