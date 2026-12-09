@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:43:01.605Z",
+  "updatedAt": "2026-12-09T15:43:20.294Z",
   "updatedThai": "9 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -795,14 +795,14 @@
       "date": "2026-12-09",
       "dayName": "9 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1735 & เบิร์น +326 kcal)",
-      "caloriesEaten": 1735,
+      "statusText": "✓ Super Deficit (กิน 1875 & เบิร์น +326 kcal)",
+      "caloriesEaten": 1875,
       "exerciseBurn": 326,
       "baseTdee": 2200,
       "tdee": 2526,
-      "deficitBurn": 791,
-      "rawDeficit": -791,
-      "protein": 147.5,
+      "deficitBurn": 651,
+      "rawDeficit": -651,
+      "protein": 180.5,
       "workouts": [
         {
           "id": "w_1796820300645",
@@ -813,6 +813,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1796830999065,
+          "time": "22:43",
+          "name": "Vitaday apple 140",
+          "cal": 140,
+          "p": 33,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1796820763728,
           "time": "19:52",
