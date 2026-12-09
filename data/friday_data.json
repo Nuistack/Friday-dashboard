@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:38:50.614Z",
+  "updatedAt": "2026-12-09T11:39:20.154Z",
   "updatedThai": "9 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -787,14 +787,14 @@
       "date": "2026-12-09",
       "dayName": "9 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1045 & เบิร์น +326 kcal)",
-      "caloriesEaten": 1045,
+      "statusText": "✓ Super Deficit (กิน 1185 & เบิร์น +326 kcal)",
+      "caloriesEaten": 1185,
       "exerciseBurn": 326,
       "baseTdee": 2200,
       "tdee": 2526,
-      "deficitBurn": 1481,
-      "rawDeficit": -1481,
-      "protein": 80,
+      "deficitBurn": 1341,
+      "rawDeficit": -1341,
+      "protein": 110,
       "workouts": [
         {
           "id": "w_1796814663063",
@@ -805,6 +805,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1796816358887,
+          "time": "18:39",
+          "name": "Iso soy baam",
+          "cal": 140,
+          "p": 30,
+          "c": 3,
+          "f": 1
+        },
         {
           "id": 1796797146488,
           "time": "13:19",
