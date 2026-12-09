@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T12:47:06.477Z",
+  "updatedAt": "2026-12-09T12:52:45.031Z",
   "updatedThai": "9 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -795,14 +795,14 @@
       "date": "2026-12-09",
       "dayName": "9 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1345 & เบิร์น +326 kcal)",
-      "caloriesEaten": 1345,
+      "statusText": "✓ Super Deficit (กิน 1735 & เบิร์น +326 kcal)",
+      "caloriesEaten": 1735,
       "exerciseBurn": 326,
       "baseTdee": 2200,
       "tdee": 2526,
-      "deficitBurn": 1181,
-      "rawDeficit": -1181,
-      "protein": 144,
+      "deficitBurn": 791,
+      "rawDeficit": -791,
+      "protein": 147.5,
       "workouts": [
         {
           "id": "w_1796820300645",
@@ -813,6 +813,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1796820763728,
+          "time": "19:52",
+          "name": "บ้าบิ่น",
+          "cal": 390,
+          "p": 3.5,
+          "c": 80,
+          "f": 10
+        },
         {
           "id": 1796820425240,
           "time": "19:47",
