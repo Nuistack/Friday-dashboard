@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-09T12:45:01.873Z",
+  "updatedAt": "2026-12-09T12:47:06.477Z",
   "updatedThai": "9 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796820425245",
+      "name": "อกไก่นุ่ม 2 ชิ้น",
+      "cal": 160,
+      "p": 34,
+      "c": 2,
+      "f": 2
+    },
     {
       "id": "f_1796797146498",
       "name": "ข้าว กลางวัน",
@@ -787,14 +795,14 @@
       "date": "2026-12-09",
       "dayName": "9 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1185 & เบิร์น +326 kcal)",
-      "caloriesEaten": 1185,
+      "statusText": "✓ Super Deficit (กิน 1345 & เบิร์น +326 kcal)",
+      "caloriesEaten": 1345,
       "exerciseBurn": 326,
       "baseTdee": 2200,
       "tdee": 2526,
-      "deficitBurn": 1341,
-      "rawDeficit": -1341,
-      "protein": 110,
+      "deficitBurn": 1181,
+      "rawDeficit": -1181,
+      "protein": 144,
       "workouts": [
         {
           "id": "w_1796820300645",
@@ -805,6 +813,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1796820425240,
+          "time": "19:47",
+          "name": "อกไก่นุ่ม 2 ชิ้น",
+          "cal": 160,
+          "p": 34,
+          "c": 2,
+          "f": 2
+        },
         {
           "id": 1796816358887,
           "time": "18:39",
