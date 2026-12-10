@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:06:28.943Z",
+  "updatedAt": "2026-12-10T17:06:44.588Z",
   "updatedThai": "11 ธ.ค. (วันศุกร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -290,16 +290,25 @@
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี)",
       "zone": "surplus",
-      "statusText": "⚠️ Surplus เกิน TDEE (+669 kcal)",
-      "caloriesEaten": 2869,
+      "statusText": "⚠️ Surplus เกิน TDEE (+869 kcal)",
+      "caloriesEaten": 3069,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": -669,
-      "rawDeficit": 669,
-      "protein": 232,
+      "deficitBurn": -869,
+      "rawDeficit": 869,
+      "protein": 233,
       "workouts": [],
       "items": [
+        {
+          "id": 1796922403383,
+          "time": "00:06",
+          "name": "เบียร์สิง",
+          "cal": 200,
+          "p": 1,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1796920267048,
           "time": "23:31",
