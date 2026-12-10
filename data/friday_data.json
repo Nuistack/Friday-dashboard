@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:05:23.617Z",
+  "updatedAt": "2026-12-10T16:05:36.864Z",
   "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -267,16 +267,25 @@
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "surplus",
-      "statusText": "⚠️ Surplus เกิน TDEE (+69 kcal)",
-      "caloriesEaten": 2269,
+      "statusText": "⚠️ Surplus เกิน TDEE (+469 kcal)",
+      "caloriesEaten": 2669,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": -69,
-      "rawDeficit": 69,
-      "protein": 227,
+      "deficitBurn": -469,
+      "rawDeficit": 469,
+      "protein": 231,
       "workouts": [],
       "items": [
+        {
+          "id": 1796918735603,
+          "time": "23:05",
+          "name": "เบียร์สิงห์กระป๋องยาว",
+          "cal": 400,
+          "p": 4,
+          "c": 32,
+          "f": 0
+        },
         {
           "id": 1796907270723,
           "time": "19:54",
