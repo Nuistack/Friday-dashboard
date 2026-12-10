@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-10T05:10:07.010Z",
+  "updatedAt": "2026-12-10T05:10:47.588Z",
   "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796879446299",
+      "name": "ข้าวกลางวัน",
+      "cal": 1000,
+      "p": 52,
+      "c": 94,
+      "f": 44
+    },
     {
       "id": "f_1796866799628",
       "name": "Proten 40 g",
@@ -227,16 +235,25 @@
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 239 & เบิร์น +0 kcal)",
-      "caloriesEaten": 239,
+      "statusText": "✓ Super Deficit (กิน 1239 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1239,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1961,
-      "rawDeficit": -1961,
-      "protein": 40,
+      "deficitBurn": 961,
+      "rawDeficit": -961,
+      "protein": 92,
       "workouts": [],
       "items": [
+        {
+          "id": 1796879446289,
+          "time": "12:10",
+          "name": "ข้าวกลางวัน",
+          "cal": 1000,
+          "p": 52,
+          "c": 94,
+          "f": 44
+        },
         {
           "id": 1796866799623,
           "time": "08:39",
