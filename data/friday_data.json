@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-10T10:38:00.671Z",
+  "updatedAt": "2026-12-10T10:46:00.724Z",
   "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796899559458",
+      "name": "Vitaday 33 g",
+      "cal": 140,
+      "p": 33,
+      "c": 0,
+      "f": 0
+    },
     {
       "id": "f_1796887300880",
       "name": "ลาเต้เย็นไม่หวาน",
@@ -243,16 +251,25 @@
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1349 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1349,
+      "statusText": "✓ Super Deficit (กิน 1489 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1489,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 851,
-      "rawDeficit": -851,
-      "protein": 98,
+      "deficitBurn": 711,
+      "rawDeficit": -711,
+      "protein": 131,
       "workouts": [],
       "items": [
+        {
+          "id": 1796899559451,
+          "time": "17:45",
+          "name": "Vitaday 33 g",
+          "cal": 140,
+          "p": 33,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1796887300877,
           "time": "14:21",
