@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-10T01:39:28.080Z",
+  "updatedAt": "2026-12-10T01:40:00.851Z",
   "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796866799628",
+      "name": "Proten 40 g",
+      "cal": 239,
+      "p": 40,
+      "c": 13,
+      "f": 2.5
+    },
     {
       "id": "f_1796820425245",
       "name": "อกไก่นุ่ม 2 ชิ้น",
@@ -219,16 +227,26 @@
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 239 & เบิร์น +0 kcal)",
+      "caloriesEaten": 239,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1961,
+      "rawDeficit": -1961,
+      "protein": 40,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1796866799623,
+          "time": "08:39",
+          "name": "Proten 40 g",
+          "cal": 239,
+          "p": 40,
+          "c": 13,
+          "f": 2.5
+        }
+      ]
     },
     {
       "date": "2026-12-09",
