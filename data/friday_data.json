@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T15:44:37.970Z",
-  "updatedThai": "9 ธ.ค. (วันพุธ - วันนี้)",
+  "updatedAt": "2026-12-10T01:39:28.080Z",
+  "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
     {
@@ -216,8 +216,23 @@
   ],
   "fullHistoricalLogs": [
     {
+      "date": "2026-12-10",
+      "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
+      "zone": "super_deficit",
+      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
+      "caloriesEaten": 0,
+      "exerciseBurn": 0,
+      "baseTdee": 2200,
+      "tdee": 2200,
+      "deficitBurn": 2200,
+      "rawDeficit": -2200,
+      "protein": 0,
+      "workouts": [],
+      "items": []
+    },
+    {
       "date": "2026-12-09",
-      "dayName": "9 ธ.ค. (วันพุธ - วันนี้)",
+      "dayName": "9 ธ.ค. (วันพุธ)",
       "zone": "super_deficit",
       "statusText": "✓ Super Deficit (กิน 1875 & เบิร์น +326 kcal)",
       "caloriesEaten": 1875,
