@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-10T07:21:06.697Z",
+  "updatedAt": "2026-12-10T07:21:42.101Z",
   "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796887300880",
+      "name": "ลาเต้เย็นไม่หวาน",
+      "cal": 110,
+      "p": 6,
+      "c": 8,
+      "f": 7
+    },
     {
       "id": "f_1796879446299",
       "name": "ข้าวกลางวัน",
@@ -235,16 +243,25 @@
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1239 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1239,
+      "statusText": "✓ Super Deficit (กิน 1349 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1349,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 961,
-      "rawDeficit": -961,
-      "protein": 92,
+      "deficitBurn": 851,
+      "rawDeficit": -851,
+      "protein": 98,
       "workouts": [],
       "items": [
+        {
+          "id": 1796887300877,
+          "time": "14:21",
+          "name": "ลาเต้เย็นไม่หวาน",
+          "cal": 110,
+          "p": 6,
+          "c": 8,
+          "f": 7
+        },
         {
           "id": 1796879446289,
           "time": "12:10",
