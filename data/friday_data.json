@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-10T12:50:11.429Z",
+  "updatedAt": "2026-12-10T12:54:32.012Z",
   "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796907270732",
+      "name": "ขนมบ้าบิ่น",
+      "cal": 240,
+      "p": 2,
+      "c": 40,
+      "f": 7
+    },
     {
       "id": "f_1796907010152",
       "name": "ข้าวเย็น",
@@ -258,17 +266,26 @@
     {
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
-      "zone": "safe_deficit",
-      "statusText": "⚡ Safe Zone (กิน 2029 & เบิร์น +0 kcal)",
-      "caloriesEaten": 2029,
+      "zone": "surplus",
+      "statusText": "⚠️ Surplus เกิน TDEE (+69 kcal)",
+      "caloriesEaten": 2269,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 171,
-      "rawDeficit": -171,
-      "protein": 225,
+      "deficitBurn": -69,
+      "rawDeficit": 69,
+      "protein": 227,
       "workouts": [],
       "items": [
+        {
+          "id": 1796907270723,
+          "time": "19:54",
+          "name": "ขนมบ้าบิ่น",
+          "cal": 240,
+          "p": 2,
+          "c": 40,
+          "f": 7
+        },
         {
           "id": 1796907010147,
           "time": "19:50",
