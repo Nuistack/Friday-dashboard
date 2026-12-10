@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-10T16:30:25.330Z",
+  "updatedAt": "2026-12-10T16:31:08.282Z",
   "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796920267053",
+      "name": "เบียร์สิงห์กระป๋องยาว 490 ml.",
+      "cal": 200,
+      "p": 1,
+      "c": 20,
+      "f": 1
+    },
     {
       "id": "f_1796907270732",
       "name": "ขนมบ้าบิ่น",
@@ -267,16 +275,25 @@
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "surplus",
-      "statusText": "⚠️ Surplus เกิน TDEE (+469 kcal)",
-      "caloriesEaten": 2669,
+      "statusText": "⚠️ Surplus เกิน TDEE (+669 kcal)",
+      "caloriesEaten": 2869,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": -469,
-      "rawDeficit": 469,
-      "protein": 231,
+      "deficitBurn": -669,
+      "rawDeficit": 669,
+      "protein": 232,
       "workouts": [],
       "items": [
+        {
+          "id": 1796920267048,
+          "time": "23:31",
+          "name": "เบียร์สิงห์กระป๋องยาว 490 ml.",
+          "cal": 200,
+          "p": 1,
+          "c": 20,
+          "f": 1
+        },
         {
           "id": 1796918735603,
           "time": "23:05",
