@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-10T12:49:34.383Z",
+  "updatedAt": "2026-12-10T12:50:11.429Z",
   "updatedThai": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796907010152",
+      "name": "ข้าวเย็น",
+      "cal": 540,
+      "p": 94,
+      "c": 3.2,
+      "f": 14
+    },
     {
       "id": "f_1796899559458",
       "name": "Vitaday 33 g",
@@ -250,17 +258,26 @@
     {
       "date": "2026-12-10",
       "dayName": "10 ธ.ค. (วันพฤหัสบดี - วันนี้)",
-      "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1489 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1489,
+      "zone": "safe_deficit",
+      "statusText": "⚡ Safe Zone (กิน 2029 & เบิร์น +0 kcal)",
+      "caloriesEaten": 2029,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 711,
-      "rawDeficit": -711,
-      "protein": 131,
+      "deficitBurn": 171,
+      "rawDeficit": -171,
+      "protein": 225,
       "workouts": [],
       "items": [
+        {
+          "id": 1796907010147,
+          "time": "19:50",
+          "name": "ข้าวเย็น",
+          "cal": 540,
+          "p": 94,
+          "c": 3.2,
+          "f": 14
+        },
         {
           "id": 1796899559451,
           "time": "17:45",
