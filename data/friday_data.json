@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-11T11:58:06.093Z",
+  "updatedAt": "2026-12-11T11:59:21.054Z",
   "updatedThai": "11 ธ.ค. (วันศุกร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1796990359808",
+      "name": "Iso bam",
+      "cal": 140,
+      "p": 30,
+      "c": 2,
+      "f": 2
+    },
     {
       "id": "f_1796920267053",
       "name": "เบียร์สิงห์กระป๋องยาว 490 ml.",
@@ -275,16 +283,25 @@
       "date": "2026-12-11",
       "dayName": "11 ธ.ค. (วันศุกร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 640 & เบิร์น +0 kcal)",
-      "caloriesEaten": 640,
+      "statusText": "✓ Super Deficit (กิน 780 & เบิร์น +0 kcal)",
+      "caloriesEaten": 780,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1560,
-      "rawDeficit": -1560,
-      "protein": 68,
+      "deficitBurn": 1420,
+      "rawDeficit": -1420,
+      "protein": 98,
       "workouts": [],
       "items": [
+        {
+          "id": 1796990359789,
+          "time": "18:59",
+          "name": "Iso bam",
+          "cal": 140,
+          "p": 30,
+          "c": 2,
+          "f": 2
+        },
         {
           "id": 1796978827571,
           "time": "15:47",
