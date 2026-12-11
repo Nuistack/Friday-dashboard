@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:51:18.203Z",
+  "updatedAt": "2026-12-11T16:51:28.981Z",
   "updatedThai": "11 ธ.ค. (วันศุกร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -313,13 +313,13 @@
       "date": "2026-12-11",
       "dayName": "11 ธ.ค. (วันศุกร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1595 & เบิร์น +502 kcal)",
-      "caloriesEaten": 1595,
+      "statusText": "✓ Super Deficit (กิน 1790 & เบิร์น +502 kcal)",
+      "caloriesEaten": 1790,
       "exerciseBurn": 502,
       "baseTdee": 2200,
       "tdee": 2702,
-      "deficitBurn": 1107,
-      "rawDeficit": -1107,
+      "deficitBurn": 912,
+      "rawDeficit": -912,
       "protein": 170,
       "workouts": [
         {
@@ -331,6 +331,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797007887730,
+          "time": "23:51",
+          "name": "ไฮบอล เลม่อน",
+          "cal": 195,
+          "p": 0,
+          "c": 8,
+          "f": 0
+        },
         {
           "id": 1797006062368,
           "time": "23:21",
