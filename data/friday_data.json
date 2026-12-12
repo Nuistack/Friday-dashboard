@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-12T05:01:35.476Z",
+  "updatedAt": "2026-12-12T05:02:49.664Z",
   "updatedThai": "12 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797051768402",
+      "name": "ข้าวมันไก่",
+      "cal": 625,
+      "p": 61.5,
+      "c": 53,
+      "f": 18
+    },
     {
       "id": "f_1797006062377",
       "name": "ไฮบอล เลม่อน",
@@ -313,16 +321,26 @@
       "date": "2026-12-12",
       "dayName": "12 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 625 & เบิร์น +0 kcal)",
+      "caloriesEaten": 625,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1575,
+      "rawDeficit": -1575,
+      "protein": 61.5,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1797051768392,
+          "time": "12:02",
+          "name": "ข้าวมันไก่",
+          "cal": 625,
+          "p": 61.5,
+          "c": 53,
+          "f": 18
+        }
+      ]
     },
     {
       "date": "2026-12-11",
