@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-12T15:51:46.622Z",
+  "updatedAt": "2026-12-12T15:52:23.435Z",
   "updatedThai": "12 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797090742168",
+      "name": "ลูกชิ้นปิ้ง",
+      "cal": 370,
+      "p": 19.3,
+      "c": 32.7,
+      "f": 17.8
+    },
     {
       "id": "f_1797083080088",
       "name": "ไข่ต้ม 7-11",
@@ -335,14 +343,14 @@
       "date": "2026-12-12",
       "dayName": "12 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1285 & เบิร์น +269 kcal)",
-      "caloriesEaten": 1285,
+      "statusText": "✓ Super Deficit (กิน 1655 & เบิร์น +269 kcal)",
+      "caloriesEaten": 1655,
       "exerciseBurn": 269,
       "baseTdee": 2200,
       "tdee": 2469,
-      "deficitBurn": 1184,
-      "rawDeficit": -1184,
-      "protein": 171.5,
+      "deficitBurn": 814,
+      "rawDeficit": -814,
+      "protein": 190.8,
       "workouts": [
         {
           "id": "w_1797080287593",
@@ -353,6 +361,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797090742154,
+          "time": "22:52",
+          "name": "ลูกชิ้นปิ้ง",
+          "cal": 370,
+          "p": 19.3,
+          "c": 32.7,
+          "f": 17.8
+        },
         {
           "id": 1797083138010,
           "time": "20:45",
