@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:44:41.344Z",
+  "updatedAt": "2026-12-12T13:45:39.242Z",
   "updatedThai": "12 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -335,14 +335,14 @@
       "date": "2026-12-12",
       "dayName": "12 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1145 & เบิร์น +269 kcal)",
-      "caloriesEaten": 1145,
+      "statusText": "✓ Super Deficit (กิน 1285 & เบิร์น +269 kcal)",
+      "caloriesEaten": 1285,
       "exerciseBurn": 269,
       "baseTdee": 2200,
       "tdee": 2469,
-      "deficitBurn": 1324,
-      "rawDeficit": -1324,
-      "protein": 138.5,
+      "deficitBurn": 1184,
+      "rawDeficit": -1184,
+      "protein": 171.5,
       "workouts": [
         {
           "id": "w_1797080287593",
@@ -353,6 +353,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797083138010,
+          "time": "20:45",
+          "name": "Vitaday 33 g",
+          "cal": 140,
+          "p": 33,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1797083080083,
           "time": "20:44",
