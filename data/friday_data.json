@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-13T06:58:47.383Z",
+  "updatedAt": "2026-12-13T06:59:40.901Z",
   "updatedThai": "13 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797145179627",
+      "name": "อเมริกาโนเย็นไม่หวาน",
+      "cal": 10,
+      "p": 0,
+      "c": 0,
+      "f": 0
+    },
     {
       "id": "f_1797090742168",
       "name": "ลูกชิ้นปิ้ง",
@@ -343,16 +351,25 @@
       "date": "2026-12-13",
       "dayName": "13 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 718 & เบิร์น +0 kcal)",
-      "caloriesEaten": 718,
+      "statusText": "✓ Super Deficit (กิน 728 & เบิร์น +0 kcal)",
+      "caloriesEaten": 728,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1482,
-      "rawDeficit": -1482,
+      "deficitBurn": 1472,
+      "rawDeficit": -1472,
       "protein": 79,
       "workouts": [],
       "items": [
+        {
+          "id": 1797145179621,
+          "time": "13:59",
+          "name": "อเมริกาโนเย็นไม่หวาน",
+          "cal": 10,
+          "p": 0,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1797145126083,
           "time": "13:58",
