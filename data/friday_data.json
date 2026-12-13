@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-13T06:59:40.901Z",
+  "updatedAt": "2026-12-13T07:01:58.696Z",
   "updatedThai": "13 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797145317416",
+      "name": "ชิโอะปัง",
+      "cal": 240,
+      "p": 5,
+      "c": 30,
+      "f": 9
+    },
     {
       "id": "f_1797145179627",
       "name": "อเมริกาโนเย็นไม่หวาน",
@@ -351,16 +359,25 @@
       "date": "2026-12-13",
       "dayName": "13 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 728 & เบิร์น +0 kcal)",
-      "caloriesEaten": 728,
+      "statusText": "✓ Super Deficit (กิน 968 & เบิร์น +0 kcal)",
+      "caloriesEaten": 968,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1472,
-      "rawDeficit": -1472,
-      "protein": 79,
+      "deficitBurn": 1232,
+      "rawDeficit": -1232,
+      "protein": 84,
       "workouts": [],
       "items": [
+        {
+          "id": 1797145317406,
+          "time": "14:01",
+          "name": "ชิโอะปัง",
+          "cal": 240,
+          "p": 5,
+          "c": 30,
+          "f": 9
+        },
         {
           "id": 1797145179621,
           "time": "13:59",
