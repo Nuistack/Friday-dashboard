@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-14T16:49:39.172Z",
+  "updatedAt": "2026-12-14T16:50:23.462Z",
   "updatedThai": "14 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797267022230",
+      "name": "ขนม 1",
+      "cal": 50,
+      "p": 3,
+      "c": 10,
+      "f": 0
+    },
     {
       "id": "f_1797255251896",
       "name": "ไก่บอนชอน 4 ชิ้น อก",
@@ -367,14 +375,14 @@
       "date": "2026-12-14",
       "dayName": "14 ธ.ค. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1240 & เบิร์น +346 kcal)",
-      "caloriesEaten": 1240,
+      "statusText": "✓ Super Deficit (กิน 1290 & เบิร์น +346 kcal)",
+      "caloriesEaten": 1290,
       "exerciseBurn": 346,
       "baseTdee": 2200,
       "tdee": 2546,
-      "deficitBurn": 1306,
-      "rawDeficit": -1306,
-      "protein": 163,
+      "deficitBurn": 1256,
+      "rawDeficit": -1256,
+      "protein": 166,
       "workouts": [
         {
           "id": "w_1797253921501",
@@ -385,6 +393,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797267022228,
+          "time": "23:50",
+          "name": "ขนม 1",
+          "cal": 50,
+          "p": 3,
+          "c": 10,
+          "f": 0
+        },
         {
           "id": 1797266977920,
           "time": "23:49",
