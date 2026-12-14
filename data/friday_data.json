@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-14T13:33:02.093Z",
+  "updatedAt": "2026-12-14T13:34:13.164Z",
   "updatedThai": "14 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797255251896",
+      "name": "ไก่บอนชอน 4 ชิ้น อก",
+      "cal": 600,
+      "p": 65,
+      "c": 38,
+      "f": 33
+    },
     {
       "id": "f_1797145317416",
       "name": "ชิโอะปัง",
@@ -359,14 +367,14 @@
       "date": "2026-12-14",
       "dayName": "14 ธ.ค. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 440 & เบิร์น +346 kcal)",
-      "caloriesEaten": 440,
+      "statusText": "✓ Super Deficit (กิน 1040 & เบิร์น +346 kcal)",
+      "caloriesEaten": 1040,
       "exerciseBurn": 346,
       "baseTdee": 2200,
       "tdee": 2546,
-      "deficitBurn": 2106,
-      "rawDeficit": -2106,
-      "protein": 97,
+      "deficitBurn": 1506,
+      "rawDeficit": -1506,
+      "protein": 162,
       "workouts": [
         {
           "id": "w_1797253921501",
@@ -377,6 +385,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797255251890,
+          "time": "20:34",
+          "name": "ไก่บอนชอน 4 ชิ้น อก",
+          "cal": 600,
+          "p": 65,
+          "c": 38,
+          "f": 33
+        },
         {
           "id": 1797253743945,
           "time": "20:09",
