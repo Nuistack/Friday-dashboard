@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:28:25.231Z",
+  "updatedAt": "2026-12-15T10:29:04.179Z",
   "updatedThai": "15 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -375,16 +375,25 @@
       "date": "2026-12-15",
       "dayName": "15 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 713 & เบิร์น +0 kcal)",
-      "caloriesEaten": 713,
+      "statusText": "✓ Super Deficit (กิน 853 & เบิร์น +0 kcal)",
+      "caloriesEaten": 853,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1487,
-      "rawDeficit": -1487,
-      "protein": 92,
+      "deficitBurn": 1347,
+      "rawDeficit": -1347,
+      "protein": 122,
       "workouts": [],
       "items": [
+        {
+          "id": 1797330542901,
+          "time": "17:29",
+          "name": "Iso bam",
+          "cal": 140,
+          "p": 30,
+          "c": 2,
+          "f": 2
+        },
         {
           "id": 1797320504553,
           "time": "14:41",
