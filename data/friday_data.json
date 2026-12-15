@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-15T12:33:27.335Z",
+  "updatedAt": "2026-12-15T12:34:16.899Z",
   "updatedThai": "15 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797338055638",
+      "name": "เนื้อย่าง 215 g",
+      "cal": 530,
+      "p": 54,
+      "c": 7,
+      "f": 32
+    },
     {
       "id": "f_1797267022230",
       "name": "ขนม 1",
@@ -381,14 +389,14 @@
       "date": "2026-12-15",
       "dayName": "15 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 853 & เบิร์น +457 kcal)",
-      "caloriesEaten": 853,
+      "statusText": "✓ Super Deficit (กิน 1383 & เบิร์น +457 kcal)",
+      "caloriesEaten": 1383,
       "exerciseBurn": 457,
       "baseTdee": 2200,
       "tdee": 2657,
-      "deficitBurn": 1804,
-      "rawDeficit": -1804,
-      "protein": 122,
+      "deficitBurn": 1274,
+      "rawDeficit": -1274,
+      "protein": 176,
       "workouts": [
         {
           "id": "w_1797330648301",
@@ -399,6 +407,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797338055634,
+          "time": "19:34",
+          "name": "เนื้อย่าง 215 g",
+          "cal": 530,
+          "p": 54,
+          "c": 7,
+          "f": 32
+        },
         {
           "id": 1797330542901,
           "time": "17:29",
