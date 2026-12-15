@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:29:04.179Z",
+  "updatedAt": "2026-12-15T10:30:49.608Z",
   "updatedThai": "15 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -190,6 +190,12 @@
   ],
   "workoutDatabase": [
     {
+      "name": "หลัง คา",
+      "duration": 90,
+      "cal": 457,
+      "cat": "เวท"
+    },
+    {
       "name": "ยิม",
       "duration": 60,
       "cal": 269,
@@ -375,15 +381,23 @@
       "date": "2026-12-15",
       "dayName": "15 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 853 & เบิร์น +0 kcal)",
+      "statusText": "✓ Super Deficit (กิน 853 & เบิร์น +457 kcal)",
       "caloriesEaten": 853,
-      "exerciseBurn": 0,
+      "exerciseBurn": 457,
       "baseTdee": 2200,
-      "tdee": 2200,
-      "deficitBurn": 1347,
-      "rawDeficit": -1347,
+      "tdee": 2657,
+      "deficitBurn": 1804,
+      "rawDeficit": -1804,
       "protein": 122,
-      "workouts": [],
+      "workouts": [
+        {
+          "id": "w_1797330648301",
+          "category": "เวท",
+          "name": "หลัง คา",
+          "duration": 90,
+          "calBurn": 457
+        }
+      ],
       "items": [
         {
           "id": 1797330542901,
