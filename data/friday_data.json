@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-15T23:18:35.682Z",
+  "updatedAt": "2026-12-15T23:19:06.386Z",
   "updatedThai": "16 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797376745147",
+      "name": "ไข่ต้ม",
+      "cal": 80,
+      "p": 6,
+      "c": 5,
+      "f": 4
+    },
     {
       "id": "f_1797338055638",
       "name": "เนื้อย่าง 215 g",
@@ -389,16 +397,26 @@
       "date": "2026-12-16",
       "dayName": "16 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 80 & เบิร์น +0 kcal)",
+      "caloriesEaten": 80,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 2120,
+      "rawDeficit": -2120,
+      "protein": 6,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1797376745138,
+          "time": "06:19",
+          "name": "ไข่ต้ม",
+          "cal": 80,
+          "p": 6,
+          "c": 5,
+          "f": 4
+        }
+      ]
     },
     {
       "date": "2026-12-15",
