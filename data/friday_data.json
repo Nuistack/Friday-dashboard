@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-17T12:27:20.017Z",
+  "updatedAt": "2026-12-17T13:30:35.319Z",
   "updatedThai": "17 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797514234018",
+      "name": "ปังปิ้งนูเทลล่า",
+      "cal": 400,
+      "p": 6,
+      "c": 48,
+      "f": 19
+    },
     {
       "id": "f_1797490433057",
       "name": "ไก่กระเทียม",
@@ -405,16 +413,25 @@
       "date": "2026-12-17",
       "dayName": "17 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1180 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1180,
+      "statusText": "✓ Super Deficit (กิน 1580 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1580,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1020,
-      "rawDeficit": -1020,
-      "protein": 126,
+      "deficitBurn": 620,
+      "rawDeficit": -620,
+      "protein": 132,
       "workouts": [],
       "items": [
+        {
+          "id": 1797514234006,
+          "time": "20:30",
+          "name": "ปังปิ้งนูเทลล่า",
+          "cal": 400,
+          "p": 6,
+          "c": 48,
+          "f": 19
+        },
         {
           "id": 1797510438742,
           "time": "19:27",
