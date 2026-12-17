@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-17T06:53:11.288Z",
+  "updatedAt": "2026-12-17T06:53:54.314Z",
   "updatedThai": "17 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797490433057",
+      "name": "ไก่กระเทียม",
+      "cal": 400,
+      "p": 40,
+      "c": 50,
+      "f": 20
+    },
     {
       "id": "f_1797376745147",
       "name": "ไข่ต้ม",
@@ -397,16 +405,26 @@
       "date": "2026-12-17",
       "dayName": "17 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 400 & เบิร์น +0 kcal)",
+      "caloriesEaten": 400,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1800,
+      "rawDeficit": -1800,
+      "protein": 40,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1797490433048,
+          "time": "13:53",
+          "name": "ไก่กระเทียม",
+          "cal": 400,
+          "p": 40,
+          "c": 50,
+          "f": 20
+        }
+      ]
     },
     {
       "date": "2026-12-16",
