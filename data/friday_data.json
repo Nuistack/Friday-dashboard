@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-19T12:28:59.589Z",
+  "updatedAt": "2026-12-19T12:29:28.743Z",
   "updatedThai": "19 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797683367508",
+      "name": "อกไก่ 1 ชิ้น",
+      "cal": 80,
+      "p": 17,
+      "c": 1,
+      "f": 1.5
+    },
     {
       "id": "f_1797670397595",
       "name": "อาหารกลางวัน",
@@ -435,14 +443,14 @@
       "date": "2026-12-19",
       "dayName": "19 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 790 & เบิร์น +261 kcal)",
-      "caloriesEaten": 790,
+      "statusText": "✓ Super Deficit (กิน 870 & เบิร์น +261 kcal)",
+      "caloriesEaten": 870,
       "exerciseBurn": 261,
       "baseTdee": 2200,
       "tdee": 2461,
-      "deficitBurn": 1671,
-      "rawDeficit": -1671,
-      "protein": 142,
+      "deficitBurn": 1591,
+      "rawDeficit": -1591,
+      "protein": 159,
       "workouts": [
         {
           "id": "w_1797682261843",
@@ -453,6 +461,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797683367504,
+          "time": "19:29",
+          "name": "อกไก่ 1 ชิ้น",
+          "cal": 80,
+          "p": 17,
+          "c": 1,
+          "f": 1.5
+        },
         {
           "id": 1797679198227,
           "time": "18:19",
