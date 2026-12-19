@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:39:03.534Z",
+  "updatedAt": "2026-12-19T12:39:09.923Z",
   "updatedThai": "19 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -451,14 +451,14 @@
       "date": "2026-12-19",
       "dayName": "19 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1030 & เบิร์น +261 kcal)",
-      "caloriesEaten": 1030,
+      "statusText": "✓ Super Deficit (กิน 1110 & เบิร์น +261 kcal)",
+      "caloriesEaten": 1110,
       "exerciseBurn": 261,
       "baseTdee": 2200,
       "tdee": 2461,
-      "deficitBurn": 1431,
-      "rawDeficit": -1431,
-      "protein": 162,
+      "deficitBurn": 1351,
+      "rawDeficit": -1351,
+      "protein": 163.5,
       "workouts": [
         {
           "id": "w_1797682261843",
@@ -469,6 +469,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797683948696,
+          "time": "19:39",
+          "name": "ขนมไข่ 1 ชิ้น",
+          "cal": 80,
+          "p": 1.5,
+          "c": 11,
+          "f": 4.5
+        },
         {
           "id": 1797683942293,
           "time": "19:39",
