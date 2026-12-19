@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:33:38.128Z",
+  "updatedAt": "2026-12-19T15:33:51.792Z",
   "updatedThai": "19 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -451,14 +451,14 @@
       "date": "2026-12-19",
       "dayName": "19 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1190 & เบิร์น +261 kcal)",
-      "caloriesEaten": 1190,
+      "statusText": "✓ Super Deficit (กิน 1610 & เบิร์น +261 kcal)",
+      "caloriesEaten": 1610,
       "exerciseBurn": 261,
       "baseTdee": 2200,
       "tdee": 2461,
-      "deficitBurn": 1271,
-      "rawDeficit": -1271,
-      "protein": 165,
+      "deficitBurn": 851,
+      "rawDeficit": -851,
+      "protein": 169,
       "workouts": [
         {
           "id": "w_1797682261843",
@@ -469,6 +469,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797694430533,
+          "time": "22:33",
+          "name": "เบียร์ไฮเนเก้น",
+          "cal": 420,
+          "p": 4,
+          "c": 31,
+          "f": 0
+        },
         {
           "id": 1797683959306,
           "time": "19:39",
