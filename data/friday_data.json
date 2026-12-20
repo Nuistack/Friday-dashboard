@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-20T16:05:53.143Z",
+  "updatedAt": "2026-12-20T16:07:16.086Z",
   "updatedThai": "20 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797782834800",
+      "name": "ไฮบอล โคล่า",
+      "cal": 190,
+      "p": 0,
+      "c": 20,
+      "f": 0
+    },
     {
       "id": "f_1797782751864",
       "name": "หม่าล่า",
@@ -473,13 +481,13 @@
       "date": "2026-12-20",
       "dayName": "20 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1826 & เบิร์น +220 kcal)",
-      "caloriesEaten": 1826,
+      "statusText": "✓ Super Deficit (กิน 2016 & เบิร์น +220 kcal)",
+      "caloriesEaten": 2016,
       "exerciseBurn": 220,
       "baseTdee": 2200,
       "tdee": 2420,
-      "deficitBurn": 594,
-      "rawDeficit": -594,
+      "deficitBurn": 404,
+      "rawDeficit": -404,
       "protein": 214,
       "workouts": [
         {
@@ -491,6 +499,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797782834792,
+          "time": "23:07",
+          "name": "ไฮบอล โคล่า",
+          "cal": 190,
+          "p": 0,
+          "c": 20,
+          "f": 0
+        },
         {
           "id": 1797782751854,
           "time": "23:05",
