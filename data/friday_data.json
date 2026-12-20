@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-20T21:22:12.947Z",
+  "updatedAt": "2026-12-20T21:22:50.612Z",
   "updatedThai": "21 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797801769338",
+      "name": "ข้าวเช้า",
+      "cal": 460,
+      "p": 28,
+      "c": 60,
+      "f": 9
+    },
     {
       "id": "f_1797782834800",
       "name": "ไฮบอล โคล่า",
@@ -481,16 +489,26 @@
       "date": "2026-12-21",
       "dayName": "21 ธ.ค. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 460 & เบิร์น +0 kcal)",
+      "caloriesEaten": 460,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1740,
+      "rawDeficit": -1740,
+      "protein": 28,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1797801769327,
+          "time": "04:22",
+          "name": "ข้าวเช้า",
+          "cal": 460,
+          "p": 28,
+          "c": 60,
+          "f": 9
+        }
+      ]
     },
     {
       "date": "2026-12-20",
