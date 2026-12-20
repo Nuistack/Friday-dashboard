@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:01:08.530Z",
+  "updatedAt": "2026-12-20T16:02:42.851Z",
   "updatedThai": "20 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -262,6 +262,12 @@
   ],
   "workoutDatabase": [
     {
+      "name": "เบเบ้",
+      "duration": 40,
+      "cal": 220,
+      "cat": "คาร์ดิโอ"
+    },
+    {
       "name": "ออก",
       "duration": 30,
       "cal": 464,
@@ -459,15 +465,23 @@
       "date": "2026-12-20",
       "dayName": "20 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1326 & เบิร์น +0 kcal)",
+      "statusText": "✓ Super Deficit (กิน 1326 & เบิร์น +220 kcal)",
       "caloriesEaten": 1326,
-      "exerciseBurn": 0,
+      "exerciseBurn": 220,
       "baseTdee": 2200,
-      "tdee": 2200,
-      "deficitBurn": 874,
-      "rawDeficit": -874,
+      "tdee": 2420,
+      "deficitBurn": 1094,
+      "rawDeficit": -1094,
       "protein": 177,
-      "workouts": [],
+      "workouts": [
+        {
+          "id": "w_1797782561579",
+          "category": "คาร์ดิโอ",
+          "name": "เบเบ้",
+          "duration": 40,
+          "calBurn": 220
+        }
+      ],
       "items": [
         {
           "id": 1797782467239,
