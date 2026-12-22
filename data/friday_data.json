@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-22T15:34:35.181Z",
+  "updatedAt": "2026-12-22T15:35:13.230Z",
   "updatedThai": "22 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1797953712009",
+      "name": "ไก่แดง",
+      "cal": 310,
+      "p": 30,
+      "c": 15,
+      "f": 16
+    },
     {
       "id": "f_1797801769338",
       "name": "ข้าวเช้า",
@@ -489,14 +497,14 @@
       "date": "2026-12-22",
       "dayName": "22 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1110 & เบิร์น +217 kcal)",
-      "caloriesEaten": 1110,
+      "statusText": "✓ Super Deficit (กิน 1420 & เบิร์น +217 kcal)",
+      "caloriesEaten": 1420,
       "exerciseBurn": 217,
       "baseTdee": 2200,
       "tdee": 2417,
-      "deficitBurn": 1307,
-      "rawDeficit": -1307,
-      "protein": 105,
+      "deficitBurn": 997,
+      "rawDeficit": -997,
+      "protein": 135,
       "workouts": [
         {
           "id": "w_1797937649481",
@@ -507,6 +515,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1797953712004,
+          "time": "22:35",
+          "name": "ไก่แดง",
+          "cal": 310,
+          "p": 30,
+          "c": 15,
+          "f": 16
+        },
         {
           "id": 1797937656219,
           "time": "18:07",
