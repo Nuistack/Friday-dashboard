@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:24:59.424Z",
+  "updatedAt": "2026-12-24T16:25:04.672Z",
   "updatedThai": "24 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -513,16 +513,25 @@
       "date": "2026-12-24",
       "dayName": "24 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "surplus",
-      "statusText": "⚠️ Surplus เกิน TDEE (+5 kcal)",
-      "caloriesEaten": 2205,
+      "statusText": "⚠️ Surplus เกิน TDEE (+250 kcal)",
+      "caloriesEaten": 2450,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": -5,
-      "rawDeficit": 5,
-      "protein": 136,
+      "deficitBurn": -250,
+      "rawDeficit": 250,
+      "protein": 138,
       "workouts": [],
       "items": [
+        {
+          "id": 1798129503455,
+          "time": "23:25",
+          "name": "เบียร์สิงห์ขวดใหญ่",
+          "cal": 245,
+          "p": 2,
+          "c": 17,
+          "f": 0
+        },
         {
           "id": 1798129498131,
           "time": "23:24",
