@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-24T16:22:28.742Z",
+  "updatedAt": "2026-12-24T16:24:59.424Z",
   "updatedThai": "24 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798129498140",
+      "name": "เบียร์สิงห์ขวดใหญ่",
+      "cal": 245,
+      "p": 2,
+      "c": 17,
+      "f": 0
+    },
     {
       "id": "f_1797957737367",
       "name": "เหล้า",
@@ -504,17 +512,26 @@
     {
       "date": "2026-12-24",
       "dayName": "24 ธ.ค. (วันพฤหัสบดี - วันนี้)",
-      "zone": "safe_deficit",
-      "statusText": "⚡ Safe Zone (กิน 1960 & เบิร์น +0 kcal)",
-      "caloriesEaten": 1960,
+      "zone": "surplus",
+      "statusText": "⚠️ Surplus เกิน TDEE (+5 kcal)",
+      "caloriesEaten": 2205,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 240,
-      "rawDeficit": -240,
-      "protein": 134,
+      "deficitBurn": -5,
+      "rawDeficit": 5,
+      "protein": 136,
       "workouts": [],
       "items": [
+        {
+          "id": 1798129498131,
+          "time": "23:24",
+          "name": "เบียร์สิงห์ขวดใหญ่",
+          "cal": 245,
+          "p": 2,
+          "c": 17,
+          "f": 0
+        },
         {
           "id": 1798118826012,
           "time": "20:27",
