@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-25T14:38:02.288Z",
+  "updatedAt": "2026-12-25T14:38:46.227Z",
   "updatedThai": "25 ธ.ค. (วันศุกร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798209524962",
+      "name": "เนื้อย่าง 180 g",
+      "cal": 420,
+      "p": 52,
+      "c": 6,
+      "f": 20
+    },
     {
       "id": "f_1798129498140",
       "name": "เบียร์สิงห์ขวดใหญ่",
@@ -513,14 +521,14 @@
       "date": "2026-12-25",
       "dayName": "25 ธ.ค. (วันศุกร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 620 & เบิร์น +229 kcal)",
-      "caloriesEaten": 620,
+      "statusText": "✓ Super Deficit (กิน 1040 & เบิร์น +229 kcal)",
+      "caloriesEaten": 1040,
       "exerciseBurn": 229,
       "baseTdee": 2200,
       "tdee": 2429,
-      "deficitBurn": 1809,
-      "rawDeficit": -1809,
-      "protein": 85,
+      "deficitBurn": 1389,
+      "rawDeficit": -1389,
+      "protein": 137,
       "workouts": [
         {
           "id": "w_1798195671421",
@@ -531,6 +539,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798209524959,
+          "time": "21:38",
+          "name": "เนื้อย่าง 180 g",
+          "cal": 420,
+          "p": 52,
+          "c": 6,
+          "f": 20
+        },
         {
           "id": 1798195809490,
           "time": "17:50",
