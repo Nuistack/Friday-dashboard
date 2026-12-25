@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-25T15:09:51.456Z",
+  "updatedAt": "2026-12-25T15:14:48.372Z",
   "updatedThai": "25 ธ.ค. (วันศุกร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798211687141",
+      "name": "น้ำมะพร้าว",
+      "cal": 60,
+      "p": 0,
+      "c": 3,
+      "f": 0
+    },
     {
       "id": "f_1798209524962",
       "name": "เนื้อย่าง 180 g",
@@ -521,13 +529,13 @@
       "date": "2026-12-25",
       "dayName": "25 ธ.ค. (วันศุกร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1040 & เบิร์น +229 kcal)",
-      "caloriesEaten": 1040,
+      "statusText": "✓ Super Deficit (กิน 1100 & เบิร์น +229 kcal)",
+      "caloriesEaten": 1100,
       "exerciseBurn": 229,
       "baseTdee": 2200,
       "tdee": 2429,
-      "deficitBurn": 1389,
-      "rawDeficit": -1389,
+      "deficitBurn": 1329,
+      "rawDeficit": -1329,
       "protein": 137,
       "workouts": [
         {
@@ -539,6 +547,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798211687137,
+          "time": "22:14",
+          "name": "น้ำมะพร้าว",
+          "cal": 60,
+          "p": 0,
+          "c": 3,
+          "f": 0
+        },
         {
           "id": 1798209524959,
           "time": "21:38",
