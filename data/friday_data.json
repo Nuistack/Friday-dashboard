@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-25T16:43:08.899Z",
+  "updatedAt": "2026-12-25T16:44:40.086Z",
   "updatedThai": "25 ธ.ค. (วันศุกร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798217078824",
+      "name": "Popcorn",
+      "cal": 754,
+      "p": 3,
+      "c": 37,
+      "f": 66
+    },
     {
       "id": "f_1798211687141",
       "name": "น้ำมะพร้าว",
@@ -529,14 +537,14 @@
       "date": "2026-12-25",
       "dayName": "25 ธ.ค. (วันศุกร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1100 & เบิร์น +229 kcal)",
-      "caloriesEaten": 1100,
+      "statusText": "✓ Super Deficit (กิน 1854 & เบิร์น +229 kcal)",
+      "caloriesEaten": 1854,
       "exerciseBurn": 229,
       "baseTdee": 2200,
       "tdee": 2429,
-      "deficitBurn": 1329,
-      "rawDeficit": -1329,
-      "protein": 137,
+      "deficitBurn": 575,
+      "rawDeficit": -575,
+      "protein": 140,
       "workouts": [
         {
           "id": "w_1798195671421",
@@ -547,6 +555,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798217078815,
+          "time": "23:44",
+          "name": "Popcorn",
+          "cal": 754,
+          "p": 3,
+          "c": 37,
+          "f": 66
+        },
         {
           "id": 1798211687137,
           "time": "22:14",
