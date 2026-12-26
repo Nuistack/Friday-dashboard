@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-26T16:05:28.284Z",
+  "updatedAt": "2026-12-26T16:06:20.193Z",
   "updatedThai": "26 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798301178906",
+      "name": "หมูทะ",
+      "cal": 850,
+      "p": 55,
+      "c": 54,
+      "f": 35
+    },
     {
       "id": "f_1798217078824",
       "name": "Popcorn",
@@ -537,14 +545,14 @@
       "date": "2026-12-26",
       "dayName": "26 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 600 & เบิร์น +421 kcal)",
-      "caloriesEaten": 600,
+      "statusText": "✓ Super Deficit (กิน 1450 & เบิร์น +421 kcal)",
+      "caloriesEaten": 1450,
       "exerciseBurn": 421,
       "baseTdee": 2200,
       "tdee": 2621,
-      "deficitBurn": 2021,
-      "rawDeficit": -2021,
-      "protein": 79.5,
+      "deficitBurn": 1171,
+      "rawDeficit": -1171,
+      "protein": 134.5,
       "workouts": [
         {
           "id": "w_1798294634575",
@@ -555,6 +563,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798301178899,
+          "time": "23:06",
+          "name": "หมูทะ",
+          "cal": 850,
+          "p": 55,
+          "c": 54,
+          "f": 35
+        },
         {
           "id": 1798277903777,
           "time": "16:38",
