@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-26T17:32:25.461Z",
+  "updatedAt": "2026-12-26T17:33:02.281Z",
   "updatedThai": "27 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798306381052",
+      "name": "ป้อปคอรน",
+      "cal": 377,
+      "p": 1.6,
+      "c": 18,
+      "f": 33
+    },
     {
       "id": "f_1798301178906",
       "name": "หมูทะ",
@@ -545,16 +553,26 @@
       "date": "2026-12-27",
       "dayName": "27 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 377 & เบิร์น +0 kcal)",
+      "caloriesEaten": 377,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 1823,
+      "rawDeficit": -1823,
+      "protein": 1.6,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1798306381048,
+          "time": "00:33",
+          "name": "ป้อปคอรน",
+          "cal": 377,
+          "p": 1.6,
+          "c": 18,
+          "f": 33
+        }
+      ]
     },
     {
       "date": "2026-12-26",
