@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:16:58.748Z",
+  "updatedAt": "2026-12-26T14:17:15.789Z",
   "updatedThai": "26 ธ.ค. (วันเสาร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -537,15 +537,23 @@
       "date": "2026-12-26",
       "dayName": "26 ธ.ค. (วันเสาร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 600 & เบิร์น +0 kcal)",
+      "statusText": "✓ Super Deficit (กิน 600 & เบิร์น +421 kcal)",
       "caloriesEaten": 600,
-      "exerciseBurn": 0,
+      "exerciseBurn": 421,
       "baseTdee": 2200,
-      "tdee": 2200,
-      "deficitBurn": 1600,
-      "rawDeficit": -1600,
+      "tdee": 2621,
+      "deficitBurn": 2021,
+      "rawDeficit": -2021,
       "protein": 79.5,
-      "workouts": [],
+      "workouts": [
+        {
+          "id": "w_1798294634575",
+          "category": "คาร์ดิโอ",
+          "name": "วิ่ง",
+          "duration": 45,
+          "calBurn": 421
+        }
+      ],
       "items": [
         {
           "id": 1798277903777,
