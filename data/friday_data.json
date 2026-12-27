@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:37:00.080Z",
+  "updatedAt": "2026-12-27T07:37:09.607Z",
   "updatedThai": "27 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -595,14 +595,14 @@
       "date": "2026-12-26",
       "dayName": "26 ธ.ค. (วันเสาร์)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1450 & เบิร์น +421 kcal)",
-      "caloriesEaten": 1450,
+      "statusText": "✓ Super Deficit (กิน 1827 & เบิร์น +421 kcal)",
+      "caloriesEaten": 1827,
       "exerciseBurn": 421,
       "baseTdee": 2200,
       "tdee": 2621,
-      "deficitBurn": 1171,
-      "rawDeficit": -1171,
-      "protein": 134.5,
+      "deficitBurn": 794,
+      "rawDeficit": -794,
+      "protein": 135.5,
       "workouts": [
         {
           "id": "w_1798294634575",
@@ -614,11 +614,11 @@
       ],
       "items": [
         {
-          "id": 1798357018875,
-          "time": "14:36",
-          "name": "ป้",
-          "cal": 0,
-          "p": 0,
+          "id": 1798357028403,
+          "time": "14:37",
+          "name": "ป้ปคอรน",
+          "cal": 377,
+          "p": 1,
           "c": 0,
           "f": 0
         },
