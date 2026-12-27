@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:42:25.136Z",
+  "updatedAt": "2026-12-27T17:43:41.733Z",
   "updatedThai": "28 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -589,14 +589,14 @@
     {
       "date": "2026-12-27",
       "dayName": "27 ธ.ค. (วันอาทิตย์)",
-      "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1508 & เบิร์น +274 kcal)",
-      "caloriesEaten": 1508,
+      "zone": "safe_deficit",
+      "statusText": "⚡ Safe Zone (กิน 2158 & เบิร์น +274 kcal)",
+      "caloriesEaten": 2158,
       "exerciseBurn": 274,
       "baseTdee": 2200,
       "tdee": 2474,
-      "deficitBurn": 966,
-      "rawDeficit": -966,
+      "deficitBurn": 316,
+      "rawDeficit": -316,
       "protein": 139,
       "workouts": [
         {
@@ -608,6 +608,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798393420507,
+          "time": "00:43",
+          "name": "เบียรและข้าวโพด",
+          "cal": 650,
+          "p": 0,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1798384333000,
           "time": "22:12",
