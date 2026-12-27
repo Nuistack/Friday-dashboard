@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:43:33.618Z",
+  "updatedAt": "2026-12-27T19:43:43.071Z",
   "updatedThai": "28 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -590,13 +590,13 @@
       "date": "2026-12-27",
       "dayName": "27 ธ.ค. (วันอาทิตย์)",
       "zone": "surplus",
-      "statusText": "⚠️ Surplus เกิน TDEE (+84 kcal)",
-      "caloriesEaten": 2558,
+      "statusText": "⚠️ Surplus เกิน TDEE (+184 kcal)",
+      "caloriesEaten": 2658,
       "exerciseBurn": 274,
       "baseTdee": 2200,
       "tdee": 2474,
-      "deficitBurn": -84,
-      "rawDeficit": 84,
+      "deficitBurn": -184,
+      "rawDeficit": 184,
       "protein": 139,
       "workouts": [
         {
@@ -608,6 +608,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798400621851,
+          "time": "02:43",
+          "name": "เหล้า",
+          "cal": 100,
+          "p": 0,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1798400612396,
           "time": "02:43",
