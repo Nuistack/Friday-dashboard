@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:36:25.339Z",
+  "updatedAt": "2026-12-27T07:36:30.787Z",
   "updatedThai": "27 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -561,16 +561,25 @@
       "date": "2026-12-27",
       "dayName": "27 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 687 & เบิร์น +0 kcal)",
-      "caloriesEaten": 687,
+      "statusText": "✓ Super Deficit (กิน 827 & เบิร์น +0 kcal)",
+      "caloriesEaten": 827,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1513,
-      "rawDeficit": -1513,
-      "protein": 26.6,
+      "deficitBurn": 1373,
+      "rawDeficit": -1373,
+      "protein": 38.6,
       "workouts": [],
       "items": [
+        {
+          "id": 1798356989554,
+          "time": "14:36",
+          "name": "ไข่ต้ม 7-11",
+          "cal": 140,
+          "p": 12,
+          "c": 1,
+          "f": 10
+        },
         {
           "id": 1798356984074,
           "time": "14:36",
