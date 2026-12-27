@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:36:30.787Z",
+  "updatedAt": "2026-12-27T07:36:49.400Z",
   "updatedThai": "27 ธ.ค. (วันอาทิตย์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -561,14 +561,14 @@
       "date": "2026-12-27",
       "dayName": "27 ธ.ค. (วันอาทิตย์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 827 & เบิร์น +0 kcal)",
-      "caloriesEaten": 827,
+      "statusText": "✓ Super Deficit (กิน 450 & เบิร์น +0 kcal)",
+      "caloriesEaten": 450,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1373,
-      "rawDeficit": -1373,
-      "protein": 38.6,
+      "deficitBurn": 1750,
+      "rawDeficit": -1750,
+      "protein": 37,
       "workouts": [],
       "items": [
         {
@@ -588,15 +588,6 @@
           "p": 25,
           "c": 35,
           "f": 10
-        },
-        {
-          "id": 1798306381048,
-          "time": "00:33",
-          "name": "ป้อปคอรน",
-          "cal": 377,
-          "p": 1.6,
-          "c": 18,
-          "f": 33
         }
       ]
     },
