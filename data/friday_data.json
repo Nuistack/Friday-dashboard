@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:43:19.788Z",
+  "updatedAt": "2026-12-27T19:43:33.618Z",
   "updatedThai": "28 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -589,14 +589,14 @@
     {
       "date": "2026-12-27",
       "dayName": "27 ธ.ค. (วันอาทิตย์)",
-      "zone": "safe_deficit",
-      "statusText": "⚡ Safe Zone (กิน 2158 & เบิร์น +274 kcal)",
-      "caloriesEaten": 2158,
+      "zone": "surplus",
+      "statusText": "⚠️ Surplus เกิน TDEE (+84 kcal)",
+      "caloriesEaten": 2558,
       "exerciseBurn": 274,
       "baseTdee": 2200,
       "tdee": 2474,
-      "deficitBurn": 316,
-      "rawDeficit": -316,
+      "deficitBurn": -84,
+      "rawDeficit": 84,
       "protein": 139,
       "workouts": [
         {
@@ -608,6 +608,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798400612396,
+          "time": "02:43",
+          "name": "เบียร",
+          "cal": 400,
+          "p": 0,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1798393420507,
           "time": "00:43",
