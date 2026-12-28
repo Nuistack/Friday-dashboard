@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-28T15:42:21.341Z",
+  "updatedAt": "2026-12-28T15:58:46.031Z",
   "updatedThai": "28 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798473524743",
+      "name": "Protein chips",
+      "cal": 170,
+      "p": 11,
+      "c": 15,
+      "f": 8
+    },
     {
       "id": "f_1798464450823",
       "name": "ข้าว",
@@ -583,14 +591,14 @@
       "date": "2026-12-28",
       "dayName": "28 ธ.ค. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1195 & เบิร์น +424 kcal)",
-      "caloriesEaten": 1195,
+      "statusText": "✓ Super Deficit (กิน 1365 & เบิร์น +424 kcal)",
+      "caloriesEaten": 1365,
       "exerciseBurn": 424,
       "baseTdee": 2200,
       "tdee": 2624,
-      "deficitBurn": 1429,
-      "rawDeficit": -1429,
-      "protein": 148,
+      "deficitBurn": 1259,
+      "rawDeficit": -1259,
+      "protein": 159,
       "workouts": [
         {
           "id": "w_1798472540047",
@@ -601,6 +609,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798473524731,
+          "time": "22:58",
+          "name": "Protein chips",
+          "cal": 170,
+          "p": 11,
+          "c": 15,
+          "f": 8
+        },
         {
           "id": 1798472459824,
           "time": "22:40",
