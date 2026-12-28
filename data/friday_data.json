@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:58:46.031Z",
+  "updatedAt": "2026-12-28T16:06:47.500Z",
   "updatedThai": "28 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -591,13 +591,13 @@
       "date": "2026-12-28",
       "dayName": "28 ธ.ค. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1365 & เบิร์น +424 kcal)",
-      "caloriesEaten": 1365,
+      "statusText": "✓ Super Deficit (กิน 1515 & เบิร์น +424 kcal)",
+      "caloriesEaten": 1515,
       "exerciseBurn": 424,
       "baseTdee": 2200,
       "tdee": 2624,
-      "deficitBurn": 1259,
-      "rawDeficit": -1259,
+      "deficitBurn": 1109,
+      "rawDeficit": -1109,
       "protein": 159,
       "workouts": [
         {
@@ -609,6 +609,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798474006198,
+          "time": "23:06",
+          "name": "เหล้า",
+          "cal": 150,
+          "p": 0,
+          "c": 0,
+          "f": 0
+        },
         {
           "id": 1798473524731,
           "time": "22:58",
