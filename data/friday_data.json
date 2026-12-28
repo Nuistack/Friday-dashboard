@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-28T13:27:04.700Z",
+  "updatedAt": "2026-12-28T13:27:32.092Z",
   "updatedThai": "28 ธ.ค. (วันจันทร์ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798464450823",
+      "name": "ข้าว",
+      "cal": 65,
+      "p": 1,
+      "c": 14,
+      "f": 1
+    },
     {
       "id": "f_1798365907180",
       "name": "ข้าวโพด",
@@ -575,16 +583,25 @@
       "date": "2026-12-28",
       "dayName": "28 ธ.ค. (วันจันทร์ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 810 & เบิร์น +0 kcal)",
-      "caloriesEaten": 810,
+      "statusText": "✓ Super Deficit (กิน 875 & เบิร์น +0 kcal)",
+      "caloriesEaten": 875,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1390,
-      "rawDeficit": -1390,
-      "protein": 99,
+      "deficitBurn": 1325,
+      "rawDeficit": -1325,
+      "protein": 100,
       "workouts": [],
       "items": [
+        {
+          "id": 1798464450812,
+          "time": "20:27",
+          "name": "ข้าว",
+          "cal": 65,
+          "p": 1,
+          "c": 14,
+          "f": 1
+        },
         {
           "id": 1798464423426,
           "time": "20:27",
