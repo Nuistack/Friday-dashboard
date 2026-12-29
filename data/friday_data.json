@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-29T07:42:01.697Z",
+  "updatedAt": "2026-12-29T07:42:40.736Z",
   "updatedThai": "29 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798530159497",
+      "name": "บราวนี่",
+      "cal": 200,
+      "p": 3,
+      "c": 30,
+      "f": 11
+    },
     {
       "id": "f_1798530120397",
       "name": "ข้าวไก่เทียม",
@@ -607,16 +615,25 @@
       "date": "2026-12-29",
       "dayName": "29 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 614 & เบิร์น +0 kcal)",
-      "caloriesEaten": 614,
+      "statusText": "✓ Super Deficit (กิน 814 & เบิร์น +0 kcal)",
+      "caloriesEaten": 814,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1586,
-      "rawDeficit": -1586,
-      "protein": 77,
+      "deficitBurn": 1386,
+      "rawDeficit": -1386,
+      "protein": 80,
       "workouts": [],
       "items": [
+        {
+          "id": 1798530159495,
+          "time": "14:42",
+          "name": "บราวนี่",
+          "cal": 200,
+          "p": 3,
+          "c": 30,
+          "f": 11
+        },
         {
           "id": 1798530120385,
           "time": "14:42",
