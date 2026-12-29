@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-29T07:38:41.043Z",
+  "updatedAt": "2026-12-29T07:42:01.697Z",
   "updatedThai": "29 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798530120397",
+      "name": "ข้าวไก่เทียม",
+      "cal": 284,
+      "p": 33,
+      "c": 25,
+      "f": 5
+    },
     {
       "id": "f_1798529919812",
       "name": "Yendrink 32 g",
@@ -599,16 +607,25 @@
       "date": "2026-12-29",
       "dayName": "29 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 330 & เบิร์น +0 kcal)",
-      "caloriesEaten": 330,
+      "statusText": "✓ Super Deficit (กิน 614 & เบิร์น +0 kcal)",
+      "caloriesEaten": 614,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1870,
-      "rawDeficit": -1870,
-      "protein": 44,
+      "deficitBurn": 1586,
+      "rawDeficit": -1586,
+      "protein": 77,
       "workouts": [],
       "items": [
+        {
+          "id": 1798530120385,
+          "time": "14:42",
+          "name": "ข้าวไก่เทียม",
+          "cal": 284,
+          "p": 33,
+          "c": 25,
+          "f": 5
+        },
         {
           "id": 1798529919810,
           "time": "14:38",
