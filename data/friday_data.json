@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-29T15:24:03.655Z",
+  "updatedAt": "2026-12-29T15:24:26.790Z",
   "updatedThai": "29 ธ.ค. (วันอังคาร - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798557865559",
+      "name": "ขรม",
+      "cal": 250,
+      "p": 2,
+      "c": 20,
+      "f": 10
+    },
     {
       "id": "f_1798530159497",
       "name": "บราวนี่",
@@ -615,14 +623,14 @@
       "date": "2026-12-29",
       "dayName": "29 ธ.ค. (วันอังคาร - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1694 & เบิร์น +250 kcal)",
-      "caloriesEaten": 1694,
+      "statusText": "✓ Super Deficit (กิน 1944 & เบิร์น +250 kcal)",
+      "caloriesEaten": 1944,
       "exerciseBurn": 250,
       "baseTdee": 2200,
       "tdee": 2450,
-      "deficitBurn": 756,
-      "rawDeficit": -756,
-      "protein": 182,
+      "deficitBurn": 506,
+      "rawDeficit": -506,
+      "protein": 184,
       "workouts": [
         {
           "id": "w_1798554703940",
@@ -633,6 +641,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798557865554,
+          "time": "22:24",
+          "name": "ขรม",
+          "cal": 250,
+          "p": 2,
+          "c": 20,
+          "f": 10
+        },
         {
           "id": 1798554748145,
           "time": "21:32",
