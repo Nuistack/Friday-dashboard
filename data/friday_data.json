@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:27:27.307Z",
+  "updatedAt": "2026-12-30T06:27:33.579Z",
   "updatedThai": "30 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -623,16 +623,25 @@
       "date": "2026-12-30",
       "dayName": "30 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 307 & เบิร์น +0 kcal)",
-      "caloriesEaten": 307,
+      "statusText": "✓ Super Deficit (กิน 547 & เบิร์น +0 kcal)",
+      "caloriesEaten": 547,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 1893,
-      "rawDeficit": -1893,
-      "protein": 57,
+      "deficitBurn": 1653,
+      "rawDeficit": -1653,
+      "protein": 62,
       "workouts": [],
       "items": [
+        {
+          "id": 1798612052363,
+          "time": "13:27",
+          "name": "ชิโอะปัง",
+          "cal": 240,
+          "p": 5,
+          "c": 30,
+          "f": 9
+        },
         {
           "id": 1798612045997,
           "time": "13:27",
