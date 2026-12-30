@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:53:58.845Z",
+  "updatedAt": "2026-12-30T14:54:09.092Z",
   "updatedThai": "30 ธ.ค. (วันพุธ - วันนี้)",
   "coins": 650,
   "foodDatabase": [
@@ -637,14 +637,14 @@
       "date": "2026-12-30",
       "dayName": "30 ธ.ค. (วันพุธ - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 1287 & เบิร์น +277 kcal)",
-      "caloriesEaten": 1287,
+      "statusText": "✓ Super Deficit (กิน 1467 & เบิร์น +277 kcal)",
+      "caloriesEaten": 1467,
       "exerciseBurn": 277,
       "baseTdee": 2200,
       "tdee": 2477,
-      "deficitBurn": 1190,
-      "rawDeficit": -1190,
-      "protein": 137,
+      "deficitBurn": 1010,
+      "rawDeficit": -1010,
+      "protein": 173,
       "workouts": [
         {
           "id": "w_1798634860970",
@@ -655,6 +655,15 @@
         }
       ],
       "items": [
+        {
+          "id": 1798642447855,
+          "time": "21:54",
+          "name": "BOBBI Plant Protein Lemonade",
+          "cal": 180,
+          "p": 36,
+          "c": 8,
+          "f": 0
+        },
         {
           "id": 1798634803113,
           "time": "19:46",
