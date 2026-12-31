@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-31T03:30:15.992Z",
+  "updatedAt": "2026-12-31T03:31:44.693Z",
   "updatedThai": "31 ธ.ค. (วันพฤหัสบดี - วันนี้)",
   "coins": 650,
   "foodDatabase": [
+    {
+      "id": "f_1798687903379",
+      "name": "รายการอาหาร",
+      "cal": 1655,
+      "p": 93,
+      "c": 112,
+      "f": 109
+    },
     {
       "id": "f_1798646131338",
       "name": "เทสโต",
@@ -645,16 +653,26 @@
       "date": "2026-12-31",
       "dayName": "31 ธ.ค. (วันพฤหัสบดี - วันนี้)",
       "zone": "super_deficit",
-      "statusText": "✓ Super Deficit (กิน 0 & เบิร์น +0 kcal)",
-      "caloriesEaten": 0,
+      "statusText": "✓ Super Deficit (กิน 1655 & เบิร์น +0 kcal)",
+      "caloriesEaten": 1655,
       "exerciseBurn": 0,
       "baseTdee": 2200,
       "tdee": 2200,
-      "deficitBurn": 2200,
-      "rawDeficit": -2200,
-      "protein": 0,
+      "deficitBurn": 545,
+      "rawDeficit": -545,
+      "protein": 93,
       "workouts": [],
-      "items": []
+      "items": [
+        {
+          "id": 1798687903367,
+          "time": "10:31",
+          "name": "รายการอาหาร",
+          "cal": 1655,
+          "p": 93,
+          "c": 112,
+          "f": 109
+        }
+      ]
     },
     {
       "date": "2026-12-30",
